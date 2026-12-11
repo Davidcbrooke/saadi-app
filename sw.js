@@ -1,5 +1,5 @@
 // SAADI app service worker: network first (so price, term and timetable changes show at once), cache as a fallback offline.
-const CACHE = 'saadi-app-v1';
+const CACHE = 'saadi-app-v2';
 const SHELL = ['./', 'index.html', 'data.js', 'timetable.js', 'manifest.webmanifest', 'img/icon-192.png', 'img/icon-512.png',
   'img/saadi-logo-512.png', 'img/bg-logo-white.png', 'img/ngl-logo-white.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())); });

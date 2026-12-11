@@ -60,6 +60,7 @@ h1,h2{font-family:var(--cond);font-weight:900;text-transform:uppercase;letter-sp
 /* ---------- the app ---------- */
 .app{min-height:100%;display:flex;flex-direction:column}
 .top{position:sticky;top:0;z-index:10;background:linear-gradient(180deg,var(--p1),var(--p2));color:#fff;padding-top:var(--safe-t)}
+.term-tag{display:inline-block;margin-left:6px;padding:1px 7px;border-radius:9px;background:#F7941D;color:#fff;font-size:11px;font-weight:700;vertical-align:2px}
 .top .row{display:flex;align-items:center;gap:12px;padding:10px 16px 12px;max-width:760px;margin:0 auto}
 .top img{height:44px;width:44px}.top h1{margin:0;font-size:24px;color:#fff;flex:1}
 .top .sub{display:block;font:500 12px var(--body);text-transform:none;opacity:.8;letter-spacing:0}
@@ -231,7 +232,7 @@ function viewTimetable(){
   const types = [...new Set(TT.classes.map(c => c.type))].sort((a, b) => (ORDER.indexOf(a) + 99) % 99 - (ORDER.indexOf(b) + 99) % 99);
   const list = TT.classes.filter(c => c.day === ttDay && (!ttType || c.type === ttType));
   const row = c => `<div class="cls" style="--c:${TYPECOL[c.type] || '#90276A'}"><div class="t">${esc(c.time.split('–')[0])}<small>to ${esc(c.time.split('–')[1] || '')}</small></div>
-      <div class="w"><b>${esc(c.name === c.type || c.name === 'MEGA Play Gym' ? c.name : c.type)}</b><small>${
+      <div class="w"><b>${esc(c.name === c.type || c.name === 'MEGA Play Gym' ? c.name : c.type)}${c.term ? ` <span class="term-tag">${esc(c.term)}</span>` : ''}</b><small>${
         [c.colour ? `<span class="dot" style="background:${GROUPCOL[c.colour] || '#999'}"></span>${esc(c.colour)} group` : '',
          c.name !== c.type && c.name !== 'MEGA Play Gym' ? esc(c.name) : '', esc(c.who)].filter(Boolean).join(' · ')}</small></div>
       ${c.link ? `<a class="book" href="${esc(c.link)}" ${ext}>Book</a>` : ''}</div>`;

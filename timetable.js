@@ -1,6 +1,6 @@
 // Made by tools/build_timetable.py from the reception timetable. Do not edit by hand: re-run the script.
 window.SAADI_TIMETABLE = {
-"source": "Autumn term 2026",
+"source": "Recreational: Spring term 2027 (from Sat 2 Jan). Other classes: this term",
 "classes": [
 {
 "day": 0,
@@ -54,7 +54,8 @@ window.SAADI_TIMETABLE = {
 "name": "Aged 4 and Reception",
 "colour": "Orange",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/6C8A74D4-C115-438E-ACB8-FF0AC8F04808"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/2C6AF8E6-FB47-4D9A-9DDE-2E62BD04F855",
+"term": "Spring 2027"
 },
 {
 "day": 0,
@@ -63,7 +64,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 1",
 "colour": "Yellow",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/46D37251-97D2-46B6-AB2C-5A1E2F11A909"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/49456B2E-9665-43F5-BB43-742DF89FBE1D",
+"term": "Spring 2027"
 },
 {
 "day": 0,
@@ -72,7 +74,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 2–3",
 "colour": "Blue",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/B1A5E5CD-A8F5-4D65-91CC-D0E28B1C55DC"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/63D53BD8-7501-4635-BB2A-A7786ED827ED",
+"term": "Spring 2027"
 },
 {
 "day": 0,
@@ -81,7 +84,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 3–4",
 "colour": "Red",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/4A60A42B-AF9A-4E94-A5ED-1D5E8F283750"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/C24798BC-3D9A-4D8C-887D-7601AC9BB25A",
+"term": "Spring 2027"
 },
 {
 "day": 0,
@@ -90,7 +94,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 4+",
 "colour": "Green",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/2F36A074-9B3F-4F7B-BA79-3DEF8544F8C2"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/634A4F8E-7B0F-4808-AE86-66DD8907A127",
+"term": "Spring 2027"
 },
 {
 "day": 0,
@@ -99,7 +104,8 @@ window.SAADI_TIMETABLE = {
 "name": "Reception–Year 1",
 "colour": "Orange",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/C4485A90-EC4E-419F-9236-29C7FA53F524"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/FD0D1494-9544-432D-93E8-2BB0ACCCC825",
+"term": "Spring 2027"
 },
 {
 "day": 0,
@@ -108,7 +114,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 2",
 "colour": "Yellow",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/4C750980-3217-4CF3-B5A3-01B20A82DF6B"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/D0B41913-581D-46C1-A362-C3EEB2933D75",
+"term": "Spring 2027"
 },
 {
 "day": 0,
@@ -117,7 +124,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 2–3",
 "colour": "Blue",
 "who": "Girls",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/F68C320E-3C4B-475B-88AD-C8EA8C1E1934"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/87510250-C468-4F76-9235-09F7FC280246",
+"term": "Spring 2027"
 },
 {
 "day": 0,
@@ -126,7 +134,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 4",
 "colour": "Red",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/E0D97B1F-0BEC-4F7A-AFE5-92E568497FE5"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/584DF33E-E94C-4FAD-B0FA-2D7B2811A5BA",
+"term": "Spring 2027"
 },
 {
 "day": 0,
@@ -135,7 +144,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 5+",
 "colour": "Green",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/C2E5A187-42E4-4E44-BA29-4A2AEF90AD46"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/4A560F29-6CF6-48DB-88B8-1B44E8B30F6E",
+"term": "Spring 2027"
 },
 {
 "day": 0,
@@ -144,7 +154,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 3–4",
 "colour": "Orange",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/221C4D5E-F241-421F-863B-707D5CBD296F"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/7900D19F-F7D6-4279-B425-CF17C24E6878",
+"term": "Spring 2027"
 },
 {
 "day": 0,
@@ -153,7 +164,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 5+",
 "colour": "Yellow",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/5719D4D9-F5C8-4AD5-A76F-09E6805ED76B"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/0CBABDBB-06C6-4A17-95DE-FC47A79B6D1C",
+"term": "Spring 2027"
 },
 {
 "day": 1,
@@ -189,7 +201,8 @@ window.SAADI_TIMETABLE = {
 "name": "Aged 4 and Reception",
 "colour": "Orange",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/E7283096-1BD0-46F7-9243-7A3A5289DB9B"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/9EB8E4AF-F165-4E2C-935A-805A0F476A65",
+"term": "Spring 2027"
 },
 {
 "day": 1,
@@ -198,7 +211,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 1",
 "colour": "Yellow",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/71151E33-DB00-41A5-B356-4D782CD43081"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/30ECA0D8-E1E1-4542-94B0-D6F543DCF249",
+"term": "Spring 2027"
 },
 {
 "day": 1,
@@ -207,7 +221,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 1–2",
 "colour": "Blue",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/7D555FC6-C18A-4EF6-B052-4500619D827C"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/54DE4670-6419-4F69-A582-6650FA51297B",
+"term": "Spring 2027"
 },
 {
 "day": 1,
@@ -216,7 +231,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 3–4",
 "colour": "Red",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/01D480B0-2374-400B-988B-AD86F5BEFB3D"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/D0C763BE-5ADC-4C56-BCBD-FD575F83D06D",
+"term": "Spring 2027"
 },
 {
 "day": 1,
@@ -225,7 +241,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 4–6",
 "colour": "Green",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/43C3A80A-ED25-4AE0-A6A6-AF41D5A5FBE5"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/934A7777-1D45-4C3D-B1DA-9C45D964373B",
+"term": "Spring 2027"
 },
 {
 "day": 1,
@@ -234,7 +251,8 @@ window.SAADI_TIMETABLE = {
 "name": "Reception–Year 1",
 "colour": "Orange",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/D26F0664-1251-4611-B8C4-9F953D40EA64"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/52EBE786-03C8-4F7C-A4BD-9DBED00B6C8E",
+"term": "Spring 2027"
 },
 {
 "day": 1,
@@ -243,7 +261,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 1–2",
 "colour": "Yellow",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/7A242FBE-ABDC-468E-B292-331E61D2E98F"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/89AC5AA5-A4D6-42E4-BB40-2FD3205C758D",
+"term": "Spring 2027"
 },
 {
 "day": 1,
@@ -252,7 +271,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 2–3",
 "colour": "Blue",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/407F8489-60DA-49BE-9815-34C22015C9D4"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/E1BA4FAF-201A-472B-8DB5-E875E9F4E7C3",
+"term": "Spring 2027"
 },
 {
 "day": 1,
@@ -261,7 +281,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 4",
 "colour": "Red",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/2B6CD9B8-CE86-42B7-B6B2-C80FAE486A19"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/60048911-94E9-4C63-AF71-36497271F1CF",
+"term": "Spring 2027"
 },
 {
 "day": 1,
@@ -270,7 +291,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 5+",
 "colour": "Green",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/8CACC2F7-B591-4CD5-90C3-B48CF97B4E51"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/C4B8A9DC-05C5-4EB8-B396-DC4A88805DCA",
+"term": "Spring 2027"
 },
 {
 "day": 1,
@@ -279,7 +301,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 2–4",
 "colour": "Orange",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/D036C3CA-19E5-40F9-9B61-68424494DA75"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/C3945ABE-E19C-43D7-B21F-4A426260D5F6",
+"term": "Spring 2027"
 },
 {
 "day": 1,
@@ -288,7 +311,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 5+",
 "colour": "Yellow",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/9B6B0E36-5947-4069-8B24-811A644BF6D3"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/1407B4CF-D807-491E-AFCF-CC9DCB2E2790",
+"term": "Spring 2027"
 },
 {
 "day": 2,
@@ -333,7 +357,8 @@ window.SAADI_TIMETABLE = {
 "name": "Aged 4 and Reception",
 "colour": "Orange",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/FC027B8F-3207-4C19-A65F-DFC742E63440"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/D8EA5971-9595-4509-9C00-5E260B012B36",
+"term": "Spring 2027"
 },
 {
 "day": 2,
@@ -342,7 +367,8 @@ window.SAADI_TIMETABLE = {
 "name": "Reception–Year 1",
 "colour": "Yellow",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/BBCFDEB3-210E-44E4-B998-F8E4B4DECD28"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/3B859351-5D5E-4860-AAC6-4A6F8DF3BCC3",
+"term": "Spring 2027"
 },
 {
 "day": 2,
@@ -351,7 +377,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 2",
 "colour": "Blue",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/7BF07BFF-09D1-49D5-8596-994555124CA5"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/E16C131C-8853-4099-A212-F5810A6243FC",
+"term": "Spring 2027"
 },
 {
 "day": 2,
@@ -360,7 +387,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 3–4",
 "colour": "Red",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/8A3405E7-B646-458F-9B2C-9B9B6628746E"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/AD971457-9F54-42B1-99A9-8A19DBA7D775",
+"term": "Spring 2027"
 },
 {
 "day": 2,
@@ -369,7 +397,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 5+",
 "colour": "Green",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/41CC2ACA-8DE5-440D-8879-F5A8D2631981"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/539DBD74-69CF-49F2-B1C6-7F77062CC78F",
+"term": "Spring 2027"
 },
 {
 "day": 2,
@@ -378,7 +407,8 @@ window.SAADI_TIMETABLE = {
 "name": "Reception–Year 1",
 "colour": "Orange",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/C6FAF8CC-619C-416C-80CF-ADEC0EC84318"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/E1052FFB-F95F-49B6-833D-426970635D12",
+"term": "Spring 2027"
 },
 {
 "day": 2,
@@ -387,7 +417,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 1–2",
 "colour": "Yellow",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/145E668C-23A5-4310-8574-6FB90C31C4A9"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/89488A36-3ADB-471B-B30E-FF5DD3A198FE",
+"term": "Spring 2027"
 },
 {
 "day": 2,
@@ -396,25 +427,28 @@ window.SAADI_TIMETABLE = {
 "name": "Year 2–3",
 "colour": "Blue",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/186D5652-7240-484F-9EDB-CBDF79F879E5"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/F7DC3A51-26AC-4F97-A8AE-5087602D8C5F",
+"term": "Spring 2027"
 },
 {
 "day": 2,
 "time": "5pm–6pm",
 "type": "Recreational",
-"name": "Year 4",
+"name": "Year 3–4",
 "colour": "Red",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/CE3EE177-037E-4705-AE27-C0690AC5F2E9"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/23A8D08C-049C-424D-9378-B2C241AC2885",
+"term": "Spring 2027"
 },
 {
 "day": 2,
 "time": "5pm–6pm",
 "type": "Recreational",
-"name": "Year 5–6",
+"name": "Year 5+",
 "colour": "Green",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/AB81F4B1-0C4D-4542-9209-9F78F4D04ABB"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/B4F5E6CF-ABC2-431E-AD92-19D4854CF7B9",
+"term": "Spring 2027"
 },
 {
 "day": 3,
@@ -450,7 +484,8 @@ window.SAADI_TIMETABLE = {
 "name": "Aged 4 and Reception",
 "colour": "Orange",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/0FB6AA85-83B0-4F7C-9909-5F76B85B6DD9"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/1D109D4F-E806-429D-BE5A-D6D63CA4A53F",
+"term": "Spring 2027"
 },
 {
 "day": 3,
@@ -459,7 +494,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 1",
 "colour": "Yellow",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/7D0FC7CB-3D06-4933-B0AC-C97090189826"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/E2100A80-5C96-49B8-962E-318FFE72C7B6",
+"term": "Spring 2027"
 },
 {
 "day": 3,
@@ -468,7 +504,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 1–2",
 "colour": "Blue",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/014E5204-237F-4361-BED7-17956B672DA9"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/60F1CB70-AC6F-4008-BA35-A66CE9B20A86",
+"term": "Spring 2027"
 },
 {
 "day": 3,
@@ -477,7 +514,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 2–3",
 "colour": "Red",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/076CEA2B-E9EC-4B90-9448-EA1FE18E5921"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/D26E9C94-D4C7-48F1-807E-F1C96F99743E",
+"term": "Spring 2027"
 },
 {
 "day": 3,
@@ -486,7 +524,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 4+",
 "colour": "Green",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/15C63263-E8E9-48FA-9D3E-97D793BEAAB7"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/FB0CFDCC-2466-43FD-ADCC-2E716C68DBEF",
+"term": "Spring 2027"
 },
 {
 "day": 3,
@@ -495,7 +534,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 1–2",
 "colour": "Orange",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/F026C966-6A90-40C1-8D35-F52C9C8ADA17"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/FAA03D3E-BBD1-4B79-9844-4158F942CA66",
+"term": "Spring 2027"
 },
 {
 "day": 3,
@@ -504,7 +544,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 3–4",
 "colour": "Yellow",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/820C6A50-86A7-4131-9BCE-03B026DB529A"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/FC7C6E9B-D890-4752-A535-C381B5AB0D5F",
+"term": "Spring 2027"
 },
 {
 "day": 3,
@@ -513,7 +554,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 4–5",
 "colour": "Blue",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/D4B86B40-F8C7-4860-BDC2-5DD65B087519"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/059F486D-7B9E-43A1-9771-996564BA670A",
+"term": "Spring 2027"
 },
 {
 "day": 3,
@@ -522,7 +564,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 6+",
 "colour": "Red",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/B90B4D71-ABB9-4323-8481-A1E4DAACFF5E"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/E47E8919-6D72-4A3E-A4E1-C65AE9F7E6CF",
+"term": "Spring 2027"
 },
 {
 "day": 4,
@@ -576,7 +619,8 @@ window.SAADI_TIMETABLE = {
 "name": "Aged 4 and Reception",
 "colour": "Orange",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/EC34FA27-5642-4FA9-8B0C-650B87F8C500"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/0F324D0D-B2C8-4513-8A59-DD368F103256",
+"term": "Spring 2027"
 },
 {
 "day": 4,
@@ -585,7 +629,8 @@ window.SAADI_TIMETABLE = {
 "name": "Reception–Year 1",
 "colour": "Yellow",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/2987CEBC-C48E-43EE-915D-989444D504A1"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/42B8BB8D-74C7-448D-B8CB-60600C6A5081",
+"term": "Spring 2027"
 },
 {
 "day": 4,
@@ -594,7 +639,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 1–2",
 "colour": "Blue",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/6D2E3C58-D1CD-498F-B6B6-E99A093BE302"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/82238435-EA88-437E-BF06-5644AAB04425",
+"term": "Spring 2027"
 },
 {
 "day": 4,
@@ -603,7 +649,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 3–4",
 "colour": "Red",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/3F989D5A-AB4A-4087-A3C7-3F8A650358F8"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/33EDB6AC-6844-4A80-8715-BFF793F344AB",
+"term": "Spring 2027"
 },
 {
 "day": 4,
@@ -612,7 +659,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 4+",
 "colour": "Green",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/41E69B2F-8105-4745-AB85-F77A95D5585C"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/1676A602-DCB6-4790-AA36-1FFF91A4A095",
+"term": "Spring 2027"
 },
 {
 "day": 4,
@@ -621,7 +669,8 @@ window.SAADI_TIMETABLE = {
 "name": "Reception–Year 1",
 "colour": "Orange",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/9CA6A4BA-1EF9-41B3-B80C-11A35D1DFBC6"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/9771A52C-FA3C-4059-8B58-B1135E6C36F3",
+"term": "Spring 2027"
 },
 {
 "day": 4,
@@ -630,7 +679,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 1–2",
 "colour": "Yellow",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/73C0D046-4F3D-4E05-A325-6B2C9A2CCC7F"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/7B0DC373-BBFF-452B-8137-EA2F3CA4FE9B",
+"term": "Spring 2027"
 },
 {
 "day": 4,
@@ -639,7 +689,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 2–3",
 "colour": "Blue",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/35A06B76-B3B7-4BF1-B7B8-5F6D5F33FF73"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/33A4DEE9-D3F2-4AB7-8854-2581211E35A2",
+"term": "Spring 2027"
 },
 {
 "day": 4,
@@ -647,8 +698,9 @@ window.SAADI_TIMETABLE = {
 "type": "Recreational",
 "name": "Year 3–4",
 "colour": "Red",
-"who": "Girls",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/D64CDF32-9A18-4F71-9990-E65F955FDD8F"
+"who": "Mixed",
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/1F7C7C56-4178-490C-921A-65446CC8780D",
+"term": "Spring 2027"
 },
 {
 "day": 4,
@@ -657,7 +709,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 5+",
 "colour": "Green",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/AE258583-DF1B-4AF3-9862-B4B7E54F8239"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/17A0F737-49B4-4782-9DCE-31C56D858A14",
+"term": "Spring 2027"
 },
 {
 "day": 4,
@@ -720,16 +773,18 @@ window.SAADI_TIMETABLE = {
 "name": "Reception–Year 1",
 "colour": "Orange",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/7CB2D834-DA2A-4680-8046-1643104C5252"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/69FF6FA5-F7E1-4388-A81E-49F1D2E5A91B",
+"term": "Spring 2027"
 },
 {
 "day": 5,
 "time": "9:45am–10:45am",
 "type": "Recreational",
-"name": "Year 1",
+"name": "Reception–Year 1",
 "colour": "Yellow",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/C407E5E3-54C2-4912-92B6-D13BE3517527"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/E58C91E2-C8F1-4C7E-8194-3800A6DAAD63",
+"term": "Spring 2027"
 },
 {
 "day": 5,
@@ -738,7 +793,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 2",
 "colour": "Blue",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/FA4BA51A-FF97-4A42-A14A-DD4B8B297838"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/0693FB70-AFB0-4D7B-A9FB-345C6551ACD1",
+"term": "Spring 2027"
 },
 {
 "day": 5,
@@ -747,7 +803,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 2–3",
 "colour": "Red",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/9E0EA19D-2272-480E-9450-6E4CB1A6564B"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/5CD5695F-8FCD-4E81-937D-6F36C5CB638A",
+"term": "Spring 2027"
 },
 {
 "day": 5,
@@ -756,7 +813,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 4–5",
 "colour": "Green",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/E8803871-482A-4104-B9A5-4773186633F3"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/DDD86DE7-D4A9-46BB-897C-99C5FF0FA346",
+"term": "Spring 2027"
 },
 {
 "day": 5,
@@ -765,7 +823,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 6+",
 "colour": "Purple",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/3179C948-0EA3-44EC-AEDC-99AFBA1DD02B"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/56C08FA2-6D68-4DA0-8B63-4E2C4429E91A",
+"term": "Spring 2027"
 },
 {
 "day": 5,
@@ -774,7 +833,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 1",
 "colour": "Orange",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/C472F59F-935A-40AB-A969-8266520263F8"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/7087A8D4-2A99-4013-8F57-46705473E27E",
+"term": "Spring 2027"
 },
 {
 "day": 5,
@@ -783,7 +843,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 2",
 "colour": "Yellow",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/FED58189-F72C-4707-80B5-9D0A315646D3"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/94E29F61-A07B-40DA-B040-7E190FF6A2A9",
+"term": "Spring 2027"
 },
 {
 "day": 5,
@@ -792,7 +853,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 3–4",
 "colour": "Blue",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/8D895F32-4130-4B17-8958-E1306C2BC2E2"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/93ADF04B-DF5E-4A25-88C6-025EB6030A8C",
+"term": "Spring 2027"
 },
 {
 "day": 5,
@@ -801,7 +863,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 4–5",
 "colour": "Red",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/F029C25D-A8A5-4755-B0D8-22A2A181A487"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/748C61B1-D334-4884-9243-F2800DC613BF",
+"term": "Spring 2027"
 },
 {
 "day": 5,
@@ -810,7 +873,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 5–6",
 "colour": "Green",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/BF53DB00-EED4-4F6B-915C-06561C9BFFC9"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/56329A69-3C71-4C9C-BF8D-36CCC56C6FEA",
+"term": "Spring 2027"
 },
 {
 "day": 5,
@@ -818,8 +882,9 @@ window.SAADI_TIMETABLE = {
 "type": "Recreational",
 "name": "Year 6+",
 "colour": "Purple",
-"who": "Girls",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/61372A94-A4D4-4A5E-9B3B-53FC2182EE30"
+"who": "Mixed",
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/D0391604-6EEB-42D5-B75F-062AEC0C18CF",
+"term": "Spring 2027"
 },
 {
 "day": 5,
@@ -828,7 +893,8 @@ window.SAADI_TIMETABLE = {
 "name": "Aged 4 and Reception",
 "colour": "Orange",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/21E2B4D0-2779-4D84-A7D4-188B48EE4636"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/551FD1E6-FBFE-4379-8F20-45925EAE0781",
+"term": "Spring 2027"
 },
 {
 "day": 5,
@@ -837,7 +903,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 1",
 "colour": "Yellow",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/9A752A50-571D-4C3A-90E5-D61238349EB0"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/617EF723-5B00-4452-8475-E5A14DD143FC",
+"term": "Spring 2027"
 },
 {
 "day": 5,
@@ -846,7 +913,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 2",
 "colour": "Blue",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/F85E4A0D-BDC4-4C07-89B5-F5F6EDECB293"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/40AAA16E-692B-4FDD-BEA3-AF50F65036CF",
+"term": "Spring 2027"
 },
 {
 "day": 5,
@@ -855,7 +923,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 3",
 "colour": "Red",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/4A1939AB-07F5-4672-BD06-83FACF635E87"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/0048362B-2EB8-4477-A7D8-5F5B8923B3A1",
+"term": "Spring 2027"
 },
 {
 "day": 5,
@@ -864,7 +933,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 4–5",
 "colour": "Green",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/BE5D3EEA-AE45-4D12-81BA-A2E09FE96BF7"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/8FED195C-ED18-4C25-9E67-48CD49B1C1D4",
+"term": "Spring 2027"
 },
 {
 "day": 5,
@@ -873,7 +943,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 5+",
 "colour": "Purple",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/E5D12C01-2F55-4CB1-8FD0-1F925DB31C56"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/A2FEE70F-721F-411D-857F-EE4F56D7D81C",
+"term": "Spring 2027"
 },
 {
 "day": 6,
@@ -882,7 +953,8 @@ window.SAADI_TIMETABLE = {
 "name": "Aged 4 and Reception",
 "colour": "Orange",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/F7B66EA9-BBB5-4CB3-9ED4-AF18E1E8AF2A"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/92F332B4-9B35-4C0E-B7D6-41D0B4BF368D",
+"term": "Spring 2027"
 },
 {
 "day": 6,
@@ -891,7 +963,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 1–2",
 "colour": "Blue",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/D5CD2674-4754-420A-AFD8-6BF44A2229DD"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/72CF745A-D62B-47C3-9F11-DD91B95D1D04",
+"term": "Spring 2027"
 },
 {
 "day": 6,
@@ -900,7 +973,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 1–2",
 "colour": "Yellow",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/9A88A758-33A0-47E2-9D79-9AD86362AC1F"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/5BE4D360-D743-4266-8322-4B908D108992",
+"term": "Spring 2027"
 },
 {
 "day": 6,
@@ -909,7 +983,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 3+",
 "colour": "Red",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/E109BAEF-8B83-474A-9F64-D1FB2834EEB9"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/FD6650A1-FA21-4657-B3FF-5C2583B1F399",
+"term": "Spring 2027"
 },
 {
 "day": 6,
@@ -918,7 +993,8 @@ window.SAADI_TIMETABLE = {
 "name": "Reception–Year 1",
 "colour": "Orange",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/7CB1D7F2-2E0C-4973-88AC-8E71BEA06BFF"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/11B87663-4C42-44EB-98ED-E330D91A34BA",
+"term": "Spring 2027"
 },
 {
 "day": 6,
@@ -927,7 +1003,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 1–2",
 "colour": "Yellow",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/5225E55F-1F3C-4FEA-9F5F-4828D69C4F5A"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/50C6954F-CE73-437A-A0F6-09075E3CF423",
+"term": "Spring 2027"
 },
 {
 "day": 6,
@@ -936,7 +1013,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 2–3",
 "colour": "Blue",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/2F85A4B0-468D-40D8-8DF1-3BE627D2A86C"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/F1855F14-52E4-4EE6-8B35-7E12A45739A6",
+"term": "Spring 2027"
 },
 {
 "day": 6,
@@ -945,7 +1023,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 3+",
 "colour": "Red",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/58E70BD1-92AD-4364-B7EB-B383CDBED95F"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/88CB360F-E70E-405C-8084-E9566A88DE19",
+"term": "Spring 2027"
 },
 {
 "day": 6,
@@ -954,7 +1033,8 @@ window.SAADI_TIMETABLE = {
 "name": "Aged 4 and Reception",
 "colour": "Orange",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/9F272AAB-2948-4DDD-8CE7-C37492EAC173"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/7B9702C1-4294-4E52-91A6-F802FABB06BC",
+"term": "Spring 2027"
 },
 {
 "day": 6,
@@ -963,7 +1043,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 1–2",
 "colour": "Yellow",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/AA0969AA-D2D0-4E58-870B-BE6669EFEC26"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/7B71F38A-3C90-4D54-A0A2-DE428C983515",
+"term": "Spring 2027"
 },
 {
 "day": 6,
@@ -972,7 +1053,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 3–4",
 "colour": "Blue",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/8222B70C-70D1-4F11-B5C1-072CBA5EA201"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/BEBCC85A-3059-4096-A87D-6559DC43B78E",
+"term": "Spring 2027"
 },
 {
 "day": 6,
@@ -981,7 +1063,8 @@ window.SAADI_TIMETABLE = {
 "name": "Year 5+",
 "colour": "Red",
 "who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/86DE0924-1238-4AEF-AEEF-4DFB333319E1"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/EB880231-F570-4DB6-A120-C2F587FBC2A6",
+"term": "Spring 2027"
 },
 {
 "day": 6,
