@@ -4,6 +4,8 @@ Run from the repo root:
 Re-run it whenever the timetable changes, then commit and push."""
 import json, re, sys
 
+# Only these class types go in the app's timetable (Dave, 11 Dec 2026). Others are booked from the Book tab.
+KEEP = {'Play Gym', 'Parent and Child', 'Pre School', 'Recreational', 'Youth Gym'}
 DAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
 COLOURS = ['ORANGE', 'YELLOW', 'BLUE', 'RED', 'GREEN', 'PURPLE']
 DAYWORD = re.compile(r'\b(MON|MONDAY|TUE|TUES|TUESDAY|WED|WEDS|WEDNESDAY|THU|THURSDAY|FRI|FRIDAY|SAT|SATURDAY|SUN|SUNDAY)\b', re.I)
@@ -42,7 +44,7 @@ for line in open(sys.argv[1], encoding='utf-8'):
     m = re.match(r'^## (.+)', line)
     if m: section = m.group(1).strip(); continue
     cells = [c.strip() for c in line.strip().strip('|').split('|')]
-    if section and len(cells) == 4 and cells[0] in DAYS:
+    if section in KEEP and len(cells) == 4 and cells[0] in DAYS:
         link = re.search(r'\((https://[^)]+)\)', cells[3])
         label, colour, who = tidy(cells[2], section)
         rows.append({'day': DAYS.index(cells[0]), 'time': cells[1], 'type': section, 'name': label,

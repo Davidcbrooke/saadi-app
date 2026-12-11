@@ -4,7 +4,7 @@ The SAADI Gymnastics parent app: an installable web app (PWA). Parents download 
 
 - **Download page**: phones and computers see it first (same pattern as the NGL app). "Just looking? Open it here" carries on in the browser. `?gate` always shows it; `?app` skips it (links from the website straight to a tab, e.g. `?app#timetable`).
 - **Book**: the same class tiles as the website's "Which class is right for you?" (Play Gym first), each opening its JustGo booking page.
-- **Timetable**: every class by day, with its own JustGo Book link. **Prices** and **Term dates**.
+- **Timetable**: Play Gym, Parent and Child, Pre-School, Recreational and Youth Gym classes by day (set by KEEP in tools/build_timetable.py), with its own JustGo Book link. **Prices** and **Term dates**.
 
 ## Keeping it up to date
 - Prices, term dates, tiles: edit `data.js`.

@@ -31,30 +31,12 @@ window.SAADI_TIMETABLE = {
 },
 {
 "day": 0,
-"time": "12:45pm–1:45pm",
-"type": "Home Education",
-"name": "Home Education",
-"colour": "",
-"who": "",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/95A912AA-670E-452D-8F2C-1FE8E0183F73"
-},
-{
-"day": 0,
 "time": "1:45pm–3:30pm",
 "type": "Play Gym",
 "name": "MEGA Play Gym",
 "colour": "",
 "who": "",
 "link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/AFF75239-937C-4E65-A54F-860CE30920D5"
-},
-{
-"day": 0,
-"time": "4pm–5:15pm",
-"type": "Novice",
-"name": "2017 or 2018 born",
-"colour": "",
-"who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/7273B0AE-E519-41A4-B49A-256A044E2C71"
 },
 {
 "day": 0,
@@ -148,15 +130,6 @@ window.SAADI_TIMETABLE = {
 },
 {
 "day": 0,
-"time": "5:15pm–6:30pm",
-"type": "Novice",
-"name": "Year 4–6",
-"colour": "",
-"who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/16E51B06-0E36-4E22-995B-947948F3B09A"
-},
-{
-"day": 0,
 "time": "6pm–7pm",
 "type": "Recreational",
 "name": "Year 3–4",
@@ -202,15 +175,6 @@ window.SAADI_TIMETABLE = {
 },
 {
 "day": 1,
-"time": "4pm–5:15pm",
-"type": "Novice",
-"name": "2019 born",
-"colour": "",
-"who": "",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/5452C662-D2FC-4893-8620-57F46BA5BA58"
-},
-{
-"day": 1,
 "time": "4pm–5pm",
 "type": "Recreational",
 "name": "Aged 4 and Reception",
@@ -253,15 +217,6 @@ window.SAADI_TIMETABLE = {
 "colour": "Green",
 "who": "Mixed",
 "link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/43C3A80A-ED25-4AE0-A6A6-AF41D5A5FBE5"
-},
-{
-"day": 1,
-"time": "5pm–6:15pm",
-"type": "Novice",
-"name": "Novice",
-"colour": "",
-"who": "",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/7ACC6827-DCCD-4F74-B599-F7CDB9CCF851"
 },
 {
 "day": 1,
@@ -364,15 +319,6 @@ window.SAADI_TIMETABLE = {
 },
 {
 "day": 2,
-"time": "4pm–5:15pm",
-"type": "Novice",
-"name": "Novice",
-"colour": "",
-"who": "",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/CC745146-8ADE-44B5-BAD0-9C4EC5229F8B"
-},
-{
-"day": 2,
 "time": "4pm–5pm",
 "type": "Recreational",
 "name": "Aged 4 and Reception",
@@ -462,15 +408,6 @@ window.SAADI_TIMETABLE = {
 "link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/AB81F4B1-0C4D-4542-9209-9F78F4D04ABB"
 },
 {
-"day": 2,
-"time": "5:15pm–6:30pm",
-"type": "Novice",
-"name": "Year 4–5",
-"colour": "",
-"who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/314AF868-CBDA-4E5E-9151-566FD6E6E7A8"
-},
-{
 "day": 3,
 "time": "9:30am–10:45am",
 "type": "Play Gym",
@@ -487,24 +424,6 @@ window.SAADI_TIMETABLE = {
 "colour": "",
 "who": "",
 "link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/A101ABC4-2A41-4DC8-825E-1EB8DE0356A2"
-},
-{
-"day": 3,
-"time": "1pm–2:15pm",
-"type": "SEN Play Gym",
-"name": "SEN Play Gym",
-"colour": "",
-"who": "",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/F45618AE-94AB-4AF9-872F-156C7BF3761D"
-},
-{
-"day": 3,
-"time": "4pm–5:15pm",
-"type": "Novice",
-"name": "Year 3–4",
-"colour": "",
-"who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/BCAFCDBA-DEAD-4AEA-B82A-A0EE78F54F1A"
 },
 {
 "day": 3,
@@ -588,24 +507,6 @@ window.SAADI_TIMETABLE = {
 "link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/B90B4D71-ABB9-4323-8481-A1E4DAACFF5E"
 },
 {
-"day": 3,
-"time": "5:15pm–6:30pm",
-"type": "Novice",
-"name": "Year 4–6",
-"colour": "",
-"who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/7B28D4BC-DA5E-45AC-8500-492268D008E4"
-},
-{
-"day": 3,
-"time": "6pm–8pm",
-"type": "Advanced Recreational",
-"name": "2 hours",
-"colour": "",
-"who": "",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/C54461E4-DDAE-4AB2-AE22-B338D88B8419"
-},
-{
 "day": 4,
 "time": "9:30am–10:45am",
 "type": "Play Gym",
@@ -649,15 +550,6 @@ window.SAADI_TIMETABLE = {
 "colour": "",
 "who": "Mixed",
 "link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/BA3ACEF4-512B-4D3C-B53F-A86D9E03F416"
-},
-{
-"day": 4,
-"time": "4pm–5:15pm",
-"type": "Novice",
-"name": "Year 3–5",
-"colour": "Purple",
-"who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/5ABA6F0E-242D-4477-8169-FFBAD639F57E"
 },
 {
 "day": 4,
@@ -748,15 +640,6 @@ window.SAADI_TIMETABLE = {
 "colour": "Green",
 "who": "Mixed",
 "link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/AE258583-DF1B-4AF3-9862-B4B7E54F8239"
-},
-{
-"day": 4,
-"time": "5:15pm–6:30pm",
-"type": "Novice",
-"name": "Year 4–7",
-"colour": "Purple",
-"who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/6F9DFF60-B6F5-42A7-B900-5CD7917DCBD8"
 },
 {
 "day": 4,
@@ -973,24 +856,6 @@ window.SAADI_TIMETABLE = {
 "colour": "Purple",
 "who": "Mixed",
 "link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/E5D12C01-2F55-4CB1-8FD0-1F925DB31C56"
-},
-{
-"day": 5,
-"time": "2pm–4pm",
-"type": "Novice Plus",
-"name": "Novice Plus",
-"colour": "",
-"who": "Boys",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/CDB62137-5900-432C-A40C-C2766CD9BB3A"
-},
-{
-"day": 6,
-"time": "9am–10:15am",
-"type": "Novice",
-"name": "Year 3–6",
-"colour": "",
-"who": "Mixed",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/B5FD2E3C-812A-42F9-A071-7F5CA0748E1A"
 },
 {
 "day": 6,
