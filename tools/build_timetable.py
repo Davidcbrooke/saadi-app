@@ -1,0 +1,59 @@
+"""Build timetable.js for the SAADI app from the reception timetable (markdown tables copied from the SAADI Hub / JustGo).
+Run from the repo root:
+  python -I tools/build_timetable.py "../../areas/saadi/operations/docs/reception-claude-pack/3 - SAADI class timetable.md"
+Re-run it whenever the timetable changes, then commit and push."""
+import json, re, sys
+
+DAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
+COLOURS = ['ORANGE', 'YELLOW', 'BLUE', 'RED', 'GREEN', 'PURPLE']
+DAYWORD = re.compile(r'\b(MON|MONDAY|TUE|TUES|TUESDAY|WED|WEDS|WEDNESDAY|THU|THURSDAY|FRI|FRIDAY|SAT|SATURDAY|SUN|SUNDAY)\b', re.I)
+TIMEWORD = re.compile(r'\b\d{1,2}([.:]\d{2})?\s*-\s*\d{1,2}[.:]\d{2}\s*(AM|PM)?\b|\b\d{1,2}([.:]\d{2})?\s*-\s*\d{1,2}([.:]\d{2})?\s*(AM|PM)\b|\b\d{1,2}([.:]\d{2})?\s*(AM|PM)\b', re.I)
+
+def tidy(name, section):
+    """'YEAR 1 - 2 / TUE 4PM / BLUE / MIXED' -> ('Year 1–2', 'Blue', 'Mixed')"""
+    parts = [p.strip() for p in name.replace(' copy', '').split('/') if p.strip()]
+    colour, who, keep = '', '', []
+    for p in parts:
+        u = p.upper()
+        if u in COLOURS: colour = p.title(); continue
+        if u in ('MIXED', 'GIRLS', 'BOYS'): who = p.title(); continue
+        p = TIMEWORD.sub('', DAYWORD.sub('', p)).strip(' -/')
+        for c in COLOURS:                                   # 'YEAR 6 + SAT 9.45AM / PURPLE'
+            if re.search(r'\b' + c + r'\b', p, re.I): colour = c.title(); p = re.sub(r'\b' + c + r'\b', '', p, flags=re.I).strip(' -/')
+        if p: keep.append(p)
+    label = ' '.join(keep)
+    label = re.sub(r'\s*-\s*', '–', label); label = re.sub(r'\s+', ' ', label).strip()
+    if label.isupper() or label.upper() == label: label = label.capitalize()
+    label = re.sub(r'\b(year|reception|novice|boys|aged)\b', lambda m: m.group(1).capitalize(), label, flags=re.I)
+    label = label.replace('Home ed session', 'Home Education').replace('Monday home ed session', 'Home Education')
+    label = re.sub(r'\s*\+', '+', label); label = re.sub(r'(\d)\s*(?:&|and)\s*(\d)', r'\1–\2', label)
+    label = re.sub(r'Reception (?:&|and) Year 1', 'Reception–Year 1', label)
+    label = re.sub(r'[()]', '', label).strip()
+    if section in ('Novice', 'Novice Plus', 'Youth Gym'):
+        label = re.sub(r'^(Boys )?Novice( plus)?( 2 hour)?', '', label, flags=re.I).strip() or section
+        if label == 'Youth Gym': label = section
+    if section == 'Advanced Recreational': label = '2 hours'
+    if section == 'Novice Plus': who = 'Boys'
+    if not label or label.lower() == section.lower(): label = section
+    return label, colour, who
+
+rows, section = [], None
+for line in open(sys.argv[1], encoding='utf-8'):
+    m = re.match(r'^## (.+)', line)
+    if m: section = m.group(1).strip(); continue
+    cells = [c.strip() for c in line.strip().strip('|').split('|')]
+    if section and len(cells) == 4 and cells[0] in DAYS:
+        link = re.search(r'\((https://[^)]+)\)', cells[3])
+        label, colour, who = tidy(cells[2], section)
+        rows.append({'day': DAYS.index(cells[0]), 'time': cells[1], 'type': section, 'name': label,
+                     'colour': colour, 'who': who, 'link': link.group(1) if link else ''})
+
+def start(t):
+    m = re.match(r'(\d{1,2})(?::(\d{2}))?(am|pm)', t)
+    h = int(m.group(1)) % 12 + (12 if m.group(3) == 'pm' else 0); return h * 60 + int(m.group(2) or 0)
+rows.sort(key=lambda r: (r['day'], start(r['time']), r['type'], r['name']))
+with open('timetable.js', 'w', encoding='utf-8', newline='\n') as f:
+    f.write('// Made by tools/build_timetable.py from the reception timetable. Do not edit by hand: re-run the script.\n')
+    f.write('window.SAADI_TIMETABLE = ' + json.dumps({'source': 'Autumn term 2026', 'classes': rows}, ensure_ascii=False, indent=0) + ';\n')
+print(len(rows), 'classes')
+for r in rows[:4] + rows[60:66]: print(r['day'], r['time'], r['type'], '|', r['name'], r['colour'], r['who'])

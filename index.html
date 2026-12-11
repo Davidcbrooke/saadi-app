@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>SAADI Gymnastics app</title>
+<meta name="description" content="Book SAADI Gymnastics classes, and see the timetable, prices and term dates. Redbourn, Hertfordshire.">
+<meta name="theme-color" content="#44165F">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="SAADI">
+<meta property="og:title" content="The SAADI Gymnastics app">
+<meta property="og:description" content="Book classes, and see the timetable, prices and term dates.">
+<meta property="og:image" content="img/icon-512.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@900&family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--p1:#6A2A8C;--p2:#44165F;--p3:#2C0E40;--pink:#E6007E;--ink:#1d1530;--muted:#6d6680;--line:#e7e2ee;--wash:#f6f3f9;
+  --cond:'Roboto Condensed',Arial,sans-serif;--body:Roboto,Arial,sans-serif;--safe-b:env(safe-area-inset-bottom,0px);--safe-t:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}html,body{margin:0;height:100%}
+body{font:16px/1.45 var(--body);color:var(--ink);background:var(--wash);-webkit-tap-highlight-color:transparent}
+a{color:var(--p1)}button{font:inherit}
+.bar7{display:flex;height:6px}.bar7 i{flex:1}
+.card{background:#fff;border-radius:18px;padding:18px;box-shadow:0 2px 10px rgba(44,14,64,.08)}
+h1,h2{font-family:var(--cond);font-weight:900;text-transform:uppercase;letter-spacing:.2px;line-height:1.05}
+
+/* ---------- download page (same pattern as the NGL app) ---------- */
+.land{position:fixed;inset:0;overflow:auto;background:var(--wash);z-index:50}
+.land-hero{background:radial-gradient(circle at 50% 30%,#6A2A8C 0%,#2C0E40 78%);color:#fff;text-align:center;padding:calc(44px + var(--safe-t)) 24px 76px;border-radius:0 0 34px 34px;position:relative;overflow:hidden}
+.land-hero .bar7{position:absolute;left:0;right:0;top:0}
+.land-icon{width:112px;height:112px;border-radius:26px;box-shadow:0 12px 30px rgba(0,0,0,.35),0 0 0 1px rgba(255,255,255,.25);display:block;margin:0 auto}
+.land-hero h1{font-size:40px;margin:16px 0 0;color:#fff}.land-hero p{opacity:.9;max-width:34ch;margin:10px auto 0}
+.land-go{margin:20px auto 0;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:10px 22px;border-radius:999px;border:2px solid rgba(255,255,255,.85);background:rgba(255,255,255,.08);color:#fff;font-weight:500;cursor:pointer}
+.land-go b{font-weight:900}.land-go:hover,.land-go:focus-visible{background:#fff;color:var(--p2)}
+.land-wrap{max-width:520px;margin:-44px auto 0;padding:0 16px 40px;position:relative}
+.land-card{margin-bottom:14px}.land-card h2{text-align:center;margin:0 0 4px;font-size:26px;color:var(--p2)}
+.small{font-size:13px;color:var(--muted);text-align:center;margin:0}
+.osbtns{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+.osbtn{display:flex;flex-direction:column;align-items:center;gap:6px;justify-content:center;padding:12px 6px;border-radius:14px;border:2px solid var(--line);background:#fff;color:var(--p2);font-weight:700;cursor:pointer}
+.osbtn small{display:block;font-size:11px;font-weight:500;color:var(--muted)}.osbtn span{text-align:center;font-size:16px}
+.osbtn.on{border-color:var(--p2);background:var(--p2);color:#fff}.osbtn.on small{color:rgba(255,255,255,.75)}
+.steps{margin:14px 0 0;padding-left:22px}.steps li{margin:8px 0}
+.note{background:#fff3e0;border-radius:12px;padding:12px 14px;font-size:14px;margin-top:14px}.note b{display:block}.note.ok{background:#e4f4ea}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 18px;border-radius:12px;border:0;background:var(--pink);color:#fff;font-weight:700;cursor:pointer;text-decoration:none}
+.btn.wide{width:100%;margin-top:14px}
+.li{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-top:1px solid var(--line)}.li:first-of-type{border-top:0}
+.li b{display:block;color:var(--p2)}.li small{display:block;color:var(--muted);font-size:13px;line-height:1.35}
+.ic{flex:none;width:38px;height:38px;border-radius:11px;display:grid;place-items:center;color:#fff}
+
+/* ---------- footer: British Gymnastics + Powered by NGL ---------- */
+.foot{margin:22px -16px 0;background:var(--p3);color:#fff;text-align:center;padding:16px 16px calc(16px + var(--safe-b));display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;font-size:12px}
+.foot img{height:30px;width:auto}.foot .sep{width:1px;height:28px;background:rgba(255,255,255,.3)}
+.foot span{font-weight:700;letter-spacing:.04em}.foot .ngl{display:flex;align-items:center;gap:8px;opacity:.9}.foot .ngl img{height:22px}
+.land .foot{margin:22px 0 0;border-radius:16px}
+
+/* ---------- the app ---------- */
+.app{min-height:100%;display:flex;flex-direction:column}
+.top{position:sticky;top:0;z-index:10;background:linear-gradient(180deg,var(--p1),var(--p2));color:#fff;padding-top:var(--safe-t)}
+.top .row{display:flex;align-items:center;gap:12px;padding:10px 16px 12px;max-width:760px;margin:0 auto}
+.top img{height:44px;width:44px}.top h1{margin:0;font-size:24px;color:#fff;flex:1}
+.top .sub{display:block;font:500 12px var(--body);text-transform:none;opacity:.8;letter-spacing:0}
+main{flex:1;width:100%;max-width:760px;margin:0 auto;padding:16px 16px calc(96px + var(--safe-b))}
+.vh{margin:4px 0 4px;font-size:28px;color:var(--p2)}.vsub{margin:0 0 14px;color:var(--muted);font-size:14px}
+.tabs{position:fixed;left:0;right:0;bottom:0;z-index:20;background:#fff;border-top:1px solid var(--line);display:flex;justify-content:center;padding-bottom:var(--safe-b);box-shadow:0 -4px 16px rgba(44,14,64,.08)}
+.tabs a{flex:1;max-width:190px;display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 4px 9px;color:var(--muted);text-decoration:none;font-size:12px;font-weight:500}
+.tabs a svg{width:26px;height:26px}.tabs a.on{color:var(--p1)}.tabs a.on b{font-weight:900}
+.tabs a b{font-weight:500}
+
+/* tiles */
+.tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(min-width:620px){.tiles{grid-template-columns:repeat(3,1fr)}}
+.tile{display:block;border-radius:16px;overflow:hidden;background:#fff;text-decoration:none;color:#fff;box-shadow:0 2px 10px rgba(44,14,64,.1);transition:transform .12s}
+.tile:active{transform:scale(.97)}
+.tile .im{aspect-ratio:1/1;background:#ddd center/cover no-repeat}
+.tile .lbl{background:var(--p2);padding:9px 10px 10px;text-align:center;font:900 17px/1.1 var(--cond);text-transform:uppercase}
+.tile .lbl small{display:block;margin-top:4px;font:400 13px var(--body);text-transform:none;opacity:.92;min-height:1em}
+.tip{margin:16px 0 0;font-size:13px;color:var(--muted);text-align:center}
+
+/* timetable */
+.days{display:flex;gap:6px;overflow-x:auto;padding:2px 0 10px;scrollbar-width:none}.days::-webkit-scrollbar{display:none}
+.day{flex:1 0 auto;min-width:46px;min-height:44px;border-radius:12px;border:2px solid var(--line);background:#fff;color:var(--p2);font-weight:700;cursor:pointer;padding:6px 10px}
+.day.on{background:var(--p2);border-color:var(--p2);color:#fff}
+.filter{display:flex;gap:6px;flex-wrap:wrap;margin:2px 0 12px}
+.chip{min-height:36px;border-radius:999px;border:1.5px solid var(--line);background:#fff;color:var(--ink);padding:5px 12px;font-size:14px;cursor:pointer}
+.chip.on{background:var(--pink);border-color:var(--pink);color:#fff;font-weight:700}
+.cls{display:flex;align-items:center;gap:12px;background:#fff;border-radius:14px;padding:12px 12px 12px 14px;margin-bottom:8px;box-shadow:0 1px 6px rgba(44,14,64,.06);border-left:6px solid var(--c,#ccc)}
+.cls .t{flex:none;width:74px;font-weight:700;color:var(--p2);font-size:14px;line-height:1.2}.cls .t small{display:block;font-weight:400;color:var(--muted)}
+.cls .w{flex:1;min-width:0}.cls .w b{display:block}.cls .w small{color:var(--muted);font-size:13px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px;vertical-align:0;border:1px solid rgba(0,0,0,.15)}
+.book{flex:none;min-height:40px;padding:8px 14px;border-radius:10px;background:var(--pink);color:#fff;text-decoration:none;font-weight:700;font-size:14px}
+.empty{background:#fff;border-radius:14px;padding:20px;text-align:center;color:var(--muted)}
+
+/* prices */
+.price{display:flex;align-items:center;gap:12px;background:#fff;border-radius:14px;padding:12px 14px;margin-bottom:8px;border-left:6px solid var(--c)}
+.price .w{flex:1}.price b{display:block}.price small{color:var(--muted);font-size:13px}
+.price .v{font:900 28px var(--cond);color:var(--p2)}
+
+/* terms */
+.term{background:#fff;border-radius:16px;padding:16px;margin-bottom:12px;border-top:6px solid var(--c,#90276A)}
+.term h2{margin:0;font-size:24px;color:var(--p2)}.term .s{color:var(--muted);font-size:14px;margin:2px 0 0}
+.term .d{font-weight:700;margin:10px 0 6px;font-size:17px}.term ul{margin:0;padding-left:20px}.term li{margin:4px 0}
+.badge{display:inline-block;margin-left:8px;vertical-align:4px;padding:3px 9px;border-radius:999px;background:#6AA525;color:#fff;font:700 11px var(--body);letter-spacing:.06em}
+.badge.next{background:#0071B3}
+.updated{margin:14px 0 0;text-align:center;color:var(--muted);font-size:12px}
+</style>
+</head>
+<body>
+<div id="land" class="land" hidden></div>
+<div id="app" class="app" hidden>
+  <header class="top"><div class="bar7" id="topbar"></div>
+    <div class="row"><img src="img/saadi-logo-512.png" alt=""><h1 id="title">Book a class<span class="sub">SAADI Gymnastics</span></h1></div></header>
+  <main id="view"></main>
+  <nav class="tabs" id="tabs"></nav>
+</div>
+<script src="data.js"></script>
+<script src="timetable.js"></script>
+<script>
+(function(){
+const D = window.SAADI, TT = window.SAADI_TIMETABLE;
+const BAR = ['#E84187','#F8D438','#E88230','#0071B3','#01AFB8','#6AA525','#90276A'];
+const bar = () => BAR.map(c => `<i style="background:${c}"></i>`).join('');
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const svg = (d, w = 20) => `<svg viewBox="0 0 24 24" width="${w}" height="${w}" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+const ICONS = {
+  book: '<rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/><path d="M9 15l2 2 4-4"/>',
+  timetable: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+  prices: '<path d="M20.6 13.4l-7.2 7.2a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/>',
+  terms: '<rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4M7 13h3M7 17h3M14 13h3"/>'
+};
+const FOOT = `<div class="foot"><img src="img/bg-logo-white.png" alt="British Gymnastics"><span>Proud to be a British Gymnastics Club</span><span class="ngl">Powered by <img src="img/ngl-logo-white.png" alt="NGL"></span></div>`;
+
+/* ---------- download page ---------- */
+const UA = navigator.userAgent;
+const isIOS = /iphone|ipad|ipod/i.test(UA) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+const isStandalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+const isMobile = isIOS || /Android/i.test(UA);
+const inAppBrowser = /Instagram|FBAN|FBAV|FB_IAB|Line\/|TikTok|Snapchat|WhatsApp/i.test(UA);
+const iosNotSafari = isIOS && /CriOS|FxiOS|EdgiOS|GSA\//.test(UA);
+const isMac = /Macintosh/i.test(UA) && !isIOS;
+let deferredPrompt = null, installed = false, landOS = isIOS ? 'ios' : /Android/i.test(UA) ? 'android' : 'pc';
+addEventListener('beforeinstallprompt', e => { e.preventDefault(); deferredPrompt = e; if (!land.hidden) showGate(); });
+addEventListener('appinstalled', () => { installed = true; deferredPrompt = null; if (!land.hidden) showGate(); });
+
+// Phones and computers see the download page first. "Just looking?" carries on in the browser (remembered).
+// ?gate always shows it; ?app skips it (for links from the website straight to a tab).
+function needGate(){
+  const q = new URLSearchParams(location.search);
+  if (q.has('gate')) return true;
+  if (isStandalone || q.has('app') || navigator.webdriver) return false;
+  try { return localStorage.getItem('saadi.browser') !== '1'; } catch (_) { return true; }
+}
+
+const SHARE = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-4px" aria-label="Share"><path d="M12 3v12M7 8l5-5 5 5"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>';
+const APPLE = '<svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8s2.3-1.3 3.1-2.5c1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg>';
+const PC = svg('<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/>', 28);
+const DROID = '<svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M17.6 9.5l1.7-3a.4.4 0 0 0-.7-.4l-1.8 3A10.8 10.8 0 0 0 12 8.2c-1.7 0-3.3.3-4.8.9l-1.8-3a.4.4 0 1 0-.7.4l1.7 3A9.6 9.6 0 0 0 1.5 17h21a9.6 9.6 0 0 0-4.9-7.5zM7 14.4a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm10 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2z"/></svg>';
+
+function installSteps(os){
+  if (os === 'ios') {
+    if (inAppBrowser || iosNotSafari) return `<div class="note"><b>Open this page in Safari first</b>Tap the <b>⋯</b> menu and choose <b>Open in Safari</b> (or copy the link into Safari). iPhone apps can only be added from Safari.</div>`;
+    return `<ol class="steps"><li>Tap the Share button ${SHARE} at the bottom of Safari</li><li>Scroll down and tap <b>Add to Home Screen</b></li><li>Tap <b>Add</b>. The SAADI icon appears on your home screen</li><li>Open SAADI from your home screen</li></ol>`;
+  }
+  if (os === 'pc') {
+    if (installed) return `<div class="note ok"><b>Installed</b>SAADI now opens in its own window. Right-click its icon in the taskbar and choose <b>Pin to taskbar</b>.</div>`;
+    return (deferredPrompt ? `<button class="btn wide" data-land="install">Install SAADI on this computer</button><p class="small" style="text-align:left;margin-top:14px">No install button? Do it by hand:</p>` : '') +
+      (isMac ? `<ol class="steps"><li><b>Safari:</b> click <b>File</b>, then <b>Add to Dock</b></li><li><b>Chrome:</b> click the install icon at the right of the address bar, then <b>Install</b></li><li>SAADI is now in your Dock and Launchpad</li></ol>`
+        : `<ol class="steps"><li>Open this page in <b>Chrome</b> or <b>Edge</b></li><li>Click the install icon at the right of the address bar (or the <b>⋮</b> / <b>⋯</b> menu, then <b>Install SAADI</b> or <b>Apps › Install this site as an app</b>)</li><li>Click <b>Install</b>. SAADI opens in its own window</li><li>Right-click the SAADI icon in the taskbar and choose <b>Pin to taskbar</b></li></ol>`);
+  }
+  if (installed) return `<div class="note ok"><b>Installed</b>Open SAADI from your home screen.</div>`;
+  if (inAppBrowser) return `<div class="note"><b>Open this page in Chrome first</b>Tap the <b>⋮</b> menu and choose <b>Open in Chrome</b> (or "Open in browser").</div>`;
+  return (deferredPrompt ? `<button class="btn wide" data-land="install">Install the SAADI app</button><p class="small" style="text-align:left;margin-top:14px">No install button? Do it by hand:</p>` : '') +
+    `<ol class="steps"><li>Open this page in <b>Chrome</b></li><li>Tap the <b>⋮</b> menu at the top right</li><li>Tap <b>Install app</b> (or <b>Add to Home screen</b>)</li><li>Open SAADI from your home screen</li></ol>`;
+}
+
+const land = document.getElementById('land'), app = document.getElementById('app');
+function showGate(){
+  const os = (k, label, logo) => `<button class="osbtn ${landOS === k ? 'on' : ''}" data-land="os" data-v="${k}">${logo}<span><small>Download for</small>${label}</span></button>`;
+  const ic = (d, c) => `<span class="ic" style="background:${c}">${svg(d)}</span>`;
+  land.innerHTML = `<section class="land-hero"><div class="bar7">${bar()}</div>
+      <img class="land-icon" src="img/icon-512.png" alt="SAADI app icon">
+      <h1>The SAADI app</h1>
+      <p>Book classes in a couple of taps, and keep the timetable, prices and term dates in your pocket.</p>
+      <button class="land-go" data-land="browser">Just looking? <b>Open it here</b></button></section>
+    <div class="land-wrap">
+      <div class="card land-card"><h2>Download the app</h2><p class="small">It's free. Choose your device</p>
+        <div class="osbtns">${os('ios', 'iPhone', APPLE)}${os('android', 'Android', DROID)}${os('pc', 'Computer', PC)}</div>
+        <div>${installSteps(landOS)}</div>
+        <p class="small" style="margin-top:16px">Already have the app? Open SAADI from your ${isMobile ? 'home screen' : 'taskbar or Dock'}, or <a href="#" data-land="browser">use it here</a>.</p>
+      </div>
+      <div class="card land-card"><h2>What's inside</h2>
+        ${[[ic(ICONS.book, '#E6007E'), 'Book a class', 'Play Gym, Pre-School, Recreational, holiday camps, parties and more, straight into JustGo'],
+           [ic(ICONS.timetable, '#0071B3'), 'Timetable', 'Every class by day, with its own Book button'],
+           [ic(ICONS.prices, '#E88230'), 'Prices', 'What each class costs, termly or pay as you go'],
+           [ic(ICONS.terms, '#6AA525'), 'Term dates', 'Terms, half terms and Skills Progression Weeks']]
+          .map(([i, t, s]) => `<div class="li">${i}<div><b>${t}</b><small>${s}</small></div></div>`).join('')}
+      </div>
+      ${FOOT}
+    </div>`;
+  land.hidden = false; app.hidden = true;
+  land.querySelectorAll('[data-land]').forEach(b => b.addEventListener('click', e => { e.preventDefault();
+    if (b.dataset.land === 'os') { landOS = b.dataset.v; showGate(); }
+    if (b.dataset.land === 'browser') { try { localStorage.setItem('saadi.browser', '1'); } catch (_) {} land.hidden = true; startApp(); }
+    if (b.dataset.land === 'install' && deferredPrompt) { deferredPrompt.prompt(); deferredPrompt.userChoice.then(r => { if (r.outcome === 'accepted') installed = true; deferredPrompt = null; showGate(); }); }
+  }));
+}
+
+/* ---------- the app ---------- */
+const TABS = [['book', 'Book'], ['timetable', 'Timetable'], ['prices', 'Prices'], ['terms', 'Term dates']];
+const TITLES = { book: 'Book a class', timetable: 'Timetable', prices: 'Prices', terms: 'Term dates' };
+const DAYS = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'], DAYNAMES = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
+// marker colour for each class type in the timetable (pathway-style colours)
+const TYPECOL = { 'Play Gym': '#E84187', 'Parent and Child': '#E84187', 'Pre School': '#E84187', 'SEN Play Gym': '#6AA525', 'Home Education': '#6AA525',
+  'Recreational': '#E88230', 'Advanced Recreational': '#E88230', 'Novice': '#0071B3', 'Novice Plus': '#0071B3', 'Youth Gym': '#01AFB8' };
+const GROUPCOL = { Orange: '#E88230', Yellow: '#F8D438', Blue: '#0071B3', Red: '#D7263D', Green: '#6AA525', Purple: '#90276A' };
+let ttDay = (new Date().getDay() + 6) % 7, ttType = '';
+const ext = 'target="_blank" rel="noopener"';
+
+function viewBook(){
+  return `<h2 class="vh">Which class is right for you?</h2><p class="vsub">Tap a class to see times and spaces, and book on JustGo.</p>
+    <div class="tiles">${D.tiles.map(t => `<a class="tile" href="${esc(t.link)}" ${ext}><div class="im" style="background-image:url('${esc(t.image)}')"></div>
+      <div class="lbl">${esc(t.name)}<small>${t.age ? esc(t.age) : '&nbsp;'}</small></div></a>`).join('')}</div>
+    <p class="tip">Bookings open in JustGo (MyBG), British Gymnastics' booking system. <a href="${esc(D.allClasses)}" ${ext}>See all classes</a></p>`;
+}
+
+function viewTimetable(){
+  const ORDER = ['Play Gym', 'Parent and Child', 'Pre School', 'Recreational', 'Advanced Recreational', 'Novice', 'Novice Plus', 'SEN Play Gym', 'Home Education', 'Youth Gym'];
+  const types = [...new Set(TT.classes.map(c => c.type))].sort((a, b) => (ORDER.indexOf(a) + 99) % 99 - (ORDER.indexOf(b) + 99) % 99);
+  const list = TT.classes.filter(c => c.day === ttDay && (!ttType || c.type === ttType));
+  const row = c => `<div class="cls" style="--c:${TYPECOL[c.type] || '#90276A'}"><div class="t">${esc(c.time.split('–')[0])}<small>to ${esc(c.time.split('–')[1] || '')}</small></div>
+      <div class="w"><b>${esc(c.name === c.type || c.name === 'MEGA Play Gym' ? c.name : c.type)}</b><small>${
+        [c.colour ? `<span class="dot" style="background:${GROUPCOL[c.colour] || '#999'}"></span>${esc(c.colour)} group` : '',
+         c.name !== c.type && c.name !== 'MEGA Play Gym' ? esc(c.name) : '', esc(c.who)].filter(Boolean).join(' · ')}</small></div>
+      ${c.link ? `<a class="book" href="${esc(c.link)}" ${ext}>Book</a>` : ''}</div>`;
+  return `<h2 class="vh">Timetable</h2><p class="vsub">${esc(TT.source)}. Tap Book to see spaces and book on JustGo.</p>
+    <div class="days" role="tablist">${DAYS.map((d, i) => `<button class="day ${i === ttDay ? 'on' : ''}" data-day="${i}" aria-label="${DAYNAMES[i]}">${d}</button>`).join('')}</div>
+    <div class="filter"><button class="chip ${!ttType ? 'on' : ''}" data-type="">All classes</button>${types.map(t => `<button class="chip ${t === ttType ? 'on' : ''}" data-type="${esc(t)}">${esc(t)}</button>`).join('')}</div>
+    ${list.length ? list.map(row).join('') : `<div class="empty">No ${ttType ? esc(ttType) + ' ' : ''}classes on ${DAYNAMES[ttDay]}.</div>`}
+    <p class="updated">Squads, One 2 One coaching and parties aren't listed here: use the Book tab.</p>`;
+}
+
+function viewPrices(){
+  return `<h2 class="vh">Prices</h2><p class="vsub">Termly classes are paid for the whole term. Pay-as-you-go sessions are booked one at a time.</p>
+    ${D.prices.map(p => `<div class="price" style="--c:${p.colour}"><div class="w"><b>${esc(p.name)}</b><small>${esc(p.note)}</small></div><div class="v">${esc(p.price)}</div></div>`).join('')}
+    <p class="updated">Updated ${esc(D.updated)}</p>`;
+}
+
+function viewTerms(){
+  const today = new Date().toISOString().slice(0, 10); let nextShown = false;
+  return `<h2 class="vh">Term dates</h2><p class="vsub">${esc(D.termsIntro)}</p>
+    ${D.terms.filter(t => t.end >= today).map((t, i) => {
+      let badge = '';
+      if (t.start <= today) badge = '<span class="badge">NOW</span>';
+      else if (!nextShown) { badge = '<span class="badge next">NEXT</span>'; nextShown = true; }
+      return `<div class="term" style="--c:${BAR[(i * 2 + 3) % 7]}"><h2>${esc(t.name)}${badge}</h2>${t.sub ? `<p class="s">${esc(t.sub)}</p>` : ''}
+        <p class="d">${esc(t.dates)}</p><ul>${t.lines.map(l => `<li>${esc(l)}</li>`).join('')}</ul></div>`; }).join('')}
+    <p class="updated">Holiday camps usually run 10am–3pm in the school holidays. Book them on the Book tab.</p>`;
+}
+
+function render(){
+  const tab = (location.hash.slice(1) || 'book'); const t = TITLES[tab] ? tab : 'book';
+  document.getElementById('title').innerHTML = `SAADI Gymnastics<span class="sub">Redbourn · ${TITLES[t]}</span>`;
+  document.getElementById('tabs').innerHTML = TABS.map(([k, l]) => `<a href="#${k}" class="${k === t ? 'on' : ''}" ${k === t ? 'aria-current="page"' : ''}>${svg(ICONS[k], 26)}<b>${l}</b></a>`).join('');
+  const v = document.getElementById('view');
+  v.innerHTML = ({ book: viewBook, timetable: viewTimetable, prices: viewPrices, terms: viewTerms }[t])() + FOOT;
+  v.querySelectorAll('[data-day]').forEach(b => b.onclick = () => { ttDay = +b.dataset.day; render(); });
+  v.querySelectorAll('[data-type]').forEach(b => b.onclick = () => { ttType = b.dataset.type; render(); });
+}
+
+let started = false;
+function startApp(){
+  app.hidden = false;
+  if (!started) { started = true; document.getElementById('topbar').innerHTML = bar(); addEventListener('hashchange', () => { render(); scrollTo(0, 0); }); }
+  render();
+}
+
+if (needGate()) showGate(); else startApp();
+if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
+})();
+</script>
+</body>
+</html>

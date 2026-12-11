@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "SAADI Gymnastics",
+  "short_name": "SAADI",
+  "description": "Book SAADI Gymnastics classes, and see the timetable, prices and term dates.",
+  "start_url": "./?app",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#2C0E40",
+  "theme_color": "#44165F",
+  "icons": [
+    { "src": "img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "img/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "img/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
