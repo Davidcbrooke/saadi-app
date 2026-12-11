@@ -477,7 +477,7 @@ window.SAADI_TIMETABLE = {
 "name": "Play Gym",
 "colour": "",
 "who": "",
-"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/A101ABC4-2A41-4DC8-825E-1EB8DE0356A2"
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/78C94C07-9399-4D0B-B154-D3D3E572107D"
 },
 {
 "day": 3,
