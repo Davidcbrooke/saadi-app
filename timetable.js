@@ -31,6 +31,15 @@ window.SAADI_TIMETABLE = {
 },
 {
 "day": 0,
+"time": "12:45pm–1:45pm",
+"type": "Home Education",
+"name": "Home Education",
+"colour": "",
+"who": "",
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/95A912AA-670E-452D-8F2C-1FE8E0183F73"
+},
+{
+"day": 0,
 "time": "1:45pm–3:30pm",
 "type": "Play Gym",
 "name": "MEGA Play Gym",
@@ -424,6 +433,15 @@ window.SAADI_TIMETABLE = {
 "colour": "",
 "who": "",
 "link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/A101ABC4-2A41-4DC8-825E-1EB8DE0356A2"
+},
+{
+"day": 3,
+"time": "1pm–2:15pm",
+"type": "SEN Play Gym",
+"name": "SEN Play Gym",
+"colour": "",
+"who": "",
+"link": "https://mybg.british-gymnastics.org/Workbench/i/r/Public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/class/F45618AE-94AB-4AF9-872F-156C7BF3761D"
 },
 {
 "day": 3,

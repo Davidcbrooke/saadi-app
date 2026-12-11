@@ -5,7 +5,7 @@ Re-run it whenever the timetable changes, then commit and push."""
 import json, re, sys
 
 # Only these class types go in the app's timetable (Dave, 11 Dec 2026). Others are booked from the Book tab.
-KEEP = {'Play Gym', 'Parent and Child', 'Pre School', 'Recreational', 'Youth Gym'}
+KEEP = {'Play Gym', 'Parent and Child', 'Pre School', 'Recreational', 'Youth Gym', 'SEN Play Gym', 'Home Education'}
 DAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
 COLOURS = ['ORANGE', 'YELLOW', 'BLUE', 'RED', 'GREEN', 'PURPLE']
 DAYWORD = re.compile(r'\b(MON|MONDAY|TUE|TUES|TUESDAY|WED|WEDS|WEDNESDAY|THU|THURSDAY|FRI|FRIDAY|SAT|SATURDAY|SUN|SUNDAY)\b', re.I)

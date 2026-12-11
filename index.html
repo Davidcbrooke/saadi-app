@@ -227,7 +227,7 @@ function viewBook(){
 }
 
 function viewTimetable(){
-  const ORDER = ['Play Gym', 'Parent and Child', 'Pre School', 'Recreational', 'Youth Gym'];
+  const ORDER = ['Play Gym', 'Parent and Child', 'Pre School', 'Recreational', 'SEN Play Gym', 'Home Education', 'Youth Gym'];
   const types = [...new Set(TT.classes.map(c => c.type))].sort((a, b) => (ORDER.indexOf(a) + 99) % 99 - (ORDER.indexOf(b) + 99) % 99);
   const list = TT.classes.filter(c => c.day === ttDay && (!ttType || c.type === ttType));
   const row = c => `<div class="cls" style="--c:${TYPECOL[c.type] || '#90276A'}"><div class="t">${esc(c.time.split('–')[0])}<small>to ${esc(c.time.split('–')[1] || '')}</small></div>
@@ -239,7 +239,7 @@ function viewTimetable(){
     <div class="days" role="tablist">${DAYS.map((d, i) => `<button class="day ${i === ttDay ? 'on' : ''}" data-day="${i}" aria-label="${DAYNAMES[i]}">${d}</button>`).join('')}</div>
     <div class="filter"><button class="chip ${!ttType ? 'on' : ''}" data-type="">All classes</button>${types.map(t => `<button class="chip ${t === ttType ? 'on' : ''}" data-type="${esc(t)}">${esc(t)}</button>`).join('')}</div>
     ${list.length ? list.map(row).join('') : `<div class="empty">No ${ttType ? esc(ttType) + ' ' : ''}classes on ${DAYNAMES[ttDay]}.</div>`}
-    <p class="updated">SEN Play Gym, Home Education, squads, holiday camps, One 2 One and parties are booked from the Book tab.</p>`;
+    <p class="updated">Squads, holiday camps, One 2 One and parties are booked from the Book tab.</p>`;
 }
 
 function viewPrices(){
