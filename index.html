@@ -71,15 +71,41 @@ main{flex:1;width:100%;max-width:760px;margin:0 auto;padding:16px 16px calc(96px
 .tabs a svg{width:26px;height:26px}.tabs a.on{color:var(--p1)}.tabs a.on b{font-weight:900}
 .tabs a b{font-weight:500}
 
-/* tiles */
-.tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-@media(min-width:620px){.tiles{grid-template-columns:repeat(3,1fr)}}
-.tile{display:block;border-radius:16px;overflow:hidden;background:#fff;text-decoration:none;color:#fff;box-shadow:0 2px 10px rgba(44,14,64,.1);transition:transform .12s}
-.tile:active{transform:scale(.97)}
-.tile .im{aspect-ratio:1/1;background:#ddd center/cover no-repeat}
-.tile .lbl{background:var(--p2);padding:9px 10px 10px;text-align:center;font:900 17px/1.1 var(--cond);text-transform:uppercase}
-.tile .lbl small{display:block;margin-top:4px;font:400 13px var(--body);text-transform:none;opacity:.92;min-height:1em}
-.tip{margin:16px 0 0;font-size:13px;color:var(--muted);text-align:center}
+/* book tab: same style as the website home page */
+.hero{margin:-16px -16px 0;background:var(--p3);color:#fff}
+.hero div{padding:26px 16px 24px}.hero h2{margin:0;font-size:36px;line-height:1.02}.hero p{margin:10px 0 0;font-size:17px}
+.hero img{display:block;width:100%;height:190px;object-fit:cover;object-position:50% 40%}
+@media(min-width:620px){.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center}.hero img{height:100%;min-height:230px}.hero div{padding:30px 24px}}
+.sec{margin:28px 0 4px;font-size:30px;color:var(--p3)}.sec+p{margin:0 0 14px}
+.qk{display:grid;gap:10px}@media(min-width:620px){.qk{grid-template-columns:repeat(3,1fr)}}
+.qk a{background:#E84187;color:#1F0A2E;text-decoration:none;border-radius:12px;padding:13px 14px;display:grid;grid-template-columns:1fr auto;gap:2px 10px;align-items:center}
+.qk b{font:900 24px/1.1 var(--cond)}.qk .a{font-weight:700;font-size:15px}.qk .w{font-size:15px}.qk .p{font:900 28px/1 var(--cond);text-align:right}
+.qk .g{grid-column:2;grid-row:2/4;background:var(--p3);color:#fff;border-radius:8px;font-weight:700;padding:0 14px;line-height:44px}
+.xm{position:relative;overflow:hidden;margin-top:14px;color:#fff;border-radius:12px;padding:66px 10px 14px;background:radial-gradient(circle at 50% 0,#C8172F,#A30F24 55%,#7D0A1B)}
+.xm>*{position:relative}.xm .lt,.xm .sn{position:absolute;left:0;right:0;pointer-events:none}
+.xm .lt{top:0;height:60px;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2260%22%3E%3Cpath%20d%3D%22M0%2012Q80%2052%20160%2012%22%20fill%3D%22none%22%20stroke%3D%22%230E3B22%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2216%22%20y%3D%2220%22%20width%3D%228%22%20height%3D%227%22%20rx%3D%222%22%20fill%3D%22%230E3B22%22/%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2234%22%20r%3D%2213%22%20fill%3D%22%23FBD43A%22%20opacity%3D%22.28%22/%3E%3Cellipse%20cx%3D%2220%22%20cy%3D%2234%22%20rx%3D%226.5%22%20ry%3D%229%22%20fill%3D%22%23FBD43A%22/%3E%3Crect%20x%3D%2296%22%20y%3D%2231%22%20width%3D%228%22%20height%3D%227%22%20rx%3D%222%22%20fill%3D%22%230E3B22%22/%3E%3Ccircle%20cx%3D%22100%22%20cy%3D%2245%22%20r%3D%2213%22%20fill%3D%22%234CC3FF%22%20opacity%3D%22.28%22/%3E%3Cellipse%20cx%3D%22100%22%20cy%3D%2245%22%20rx%3D%226.5%22%20ry%3D%229%22%20fill%3D%22%234CC3FF%22/%3E%3C/svg%3E") repeat-x}.xm .lt.b{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2260%22%3E%3Crect%20x%3D%2256%22%20y%3D%2231%22%20width%3D%228%22%20height%3D%227%22%20rx%3D%222%22%20fill%3D%22%230E3B22%22/%3E%3Ccircle%20cx%3D%2260%22%20cy%3D%2245%22%20r%3D%2213%22%20fill%3D%22%237BD13A%22%20opacity%3D%22.28%22/%3E%3Cellipse%20cx%3D%2260%22%20cy%3D%2245%22%20rx%3D%226.5%22%20ry%3D%229%22%20fill%3D%22%237BD13A%22/%3E%3Crect%20x%3D%22136%22%20y%3D%2220%22%20width%3D%228%22%20height%3D%227%22%20rx%3D%222%22%20fill%3D%22%230E3B22%22/%3E%3Ccircle%20cx%3D%22140%22%20cy%3D%2234%22%20r%3D%2213%22%20fill%3D%22%23FF8AC2%22%20opacity%3D%22.28%22/%3E%3Cellipse%20cx%3D%22140%22%20cy%3D%2234%22%20rx%3D%226.5%22%20ry%3D%229%22%20fill%3D%22%23FF8AC2%22/%3E%3C/svg%3E")}
+.xm .sn{top:0;bottom:0;opacity:.75;background-image:radial-gradient(circle,#fff 2.5px,transparent 3px),radial-gradient(circle,#fff 1.6px,transparent 2.1px),radial-gradient(circle,#fff 3.4px,transparent 3.9px);background-size:130px 130px,90px 90px,210px 210px;background-position:20px 10px,50px 60px,110px 30px}
+.xm h2{margin:0;font-size:34px;text-align:center}.xm .dt{margin:4px 0 14px;text-align:center;font-weight:700;font-size:17px;color:#FFE27A}
+.xm .rw{display:grid;gap:8px}@media(min-width:620px){.xm .rw{grid-template-columns:1fr 1fr}}
+.xm .rw a{color:var(--p3);background:#fff;border-radius:12px;text-decoration:none;padding:10px;display:flex;align-items:center;gap:10px}
+.xm .e{flex:none;font-size:24px;line-height:1}.xm .t{flex:1;min-width:0;font-size:14px;line-height:1.35}.xm .t b{display:block;font-size:17px}
+.xm .p{flex:none;background:#146B3A;color:#fff;font-weight:700;border-radius:8px;padding:0 12px;line-height:44px}
+@media (prefers-reduced-motion:no-preference){.xm .lt{animation:xt 1.8s ease-in-out infinite}.xm .lt.b{animation-delay:-.9s}.xm .sn{animation:xs 14s linear infinite}
+@keyframes xt{50%{filter:brightness(.72)}}@keyframes xs{to{background-position:20px 270px,50px 240px,110px 450px}}}
+.ages{display:grid;grid-template-columns:repeat(12,1fr);gap:8px;margin-top:10px}
+.ages button{grid-column:span 4;min-height:48px;border-radius:10px;border:2px solid #5E2183;background:#fff;color:#5E2183;font:900 20px var(--cond);cursor:pointer;padding:0 4px}
+.ages button:nth-child(n+4){grid-column:span 3}.ages button.on{background:#5E2183;color:#fff}
+@media(min-width:620px){.ages{grid-template-columns:repeat(7,1fr)}.ages button,.ages button:nth-child(n+4){grid-column:auto}}
+.ages button:focus-visible{outline:3px solid #D6006F;outline-offset:2px}
+.sum{margin:14px 0 10px;font-weight:700}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}@media(min-width:620px){.cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.cc{display:flex;flex-direction:column;background:#fff;border:1px solid #DCD0E4;border-radius:12px;overflow:hidden;text-decoration:none;color:#1F0A2E}
+.cc:active,.qk a:active,.xm .rw a:active{opacity:.85}
+.cc .h{background:var(--k);color:var(--i,#1F0A2E);padding:11px 12px}.cc .h b{display:block;font:900 22px/1.1 var(--cond)}.cc .h small{display:block;margin-top:2px;font-size:14px;font-weight:700}
+.cc .b{padding:11px 12px 12px;display:flex;flex-direction:column;flex:1;font-size:15px;line-height:1.35}
+.cc .m{margin-top:auto;padding-top:9px;color:#574266;font-size:14px}.cc .m b{font:900 26px/1.15 var(--cond);color:#1F0A2E}.cc .m span{display:block;margin-bottom:2px}
+.cc .g{margin-top:10px;background:#5E2183;color:#fff;font-weight:700;border-radius:8px;text-align:center;line-height:44px;font-size:15px}
+.tip{margin:16px 0 0;font-size:14px;color:var(--muted);text-align:center}
 
 /* timetable */
 .days{display:flex;gap:6px;overflow-x:auto;padding:2px 0 10px;scrollbar-width:none}.days::-webkit-scrollbar{display:none}
@@ -215,15 +241,31 @@ const TITLES = { book: 'Book a class', timetable: 'Timetable', prices: 'Prices',
 const DAYS = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'], DAYNAMES = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
 // marker colour for each class type in the timetable (pathway-style colours)
 const TYPECOL = { 'Play Gym': '#E84187', 'Parent and Child': '#E84187', 'Pre School': '#E84187', 'SEN Play Gym': '#6AA525', 'Home Education': '#6AA525',
-  'Recreational': '#E88230', 'Advanced Recreational': '#E88230', 'Novice': '#0071B3', 'Novice Plus': '#0071B3', 'Youth Gym': '#01AFB8' };
+  'Recreational': '#E88230', 'Advanced Recreational': '#E88230', 'Novice': '#FBD43A', 'Novice Plus': '#00AEB7', 'Youth Gym': '#8F286B' };
 const GROUPCOL = { Orange: '#E88230', Yellow: '#F8D438', Blue: '#0071B3', Red: '#D7263D', Green: '#6AA525', Purple: '#90276A' };
 let ttDay = (new Date().getDay() + 6) % 7, ttType = '';
 const ext = 'target="_blank" rel="noopener"';
 
+// the age buttons on the Book tab, the same as the website
+const AGES = [['Under 2', 0, 1, 'for under 2s'], ['2', 2, 2, 'for age 2'], ['3', 3, 3, 'for age 3'], ['4 to 5', 4, 5, 'for ages 4 to 5'], ['6 to 10', 6, 10, 'for ages 6 to 10'], ['11 to 16', 11, 16, 'for ages 11 to 16'], ['Show all']];
+let age = 6;
+function classCards(){
+  const A = AGES[age], list = D.classes.filter(c => age === 6 || (c.lo <= A[2] && c.hi >= A[1]));
+  return `<p class="sum" role="status">${age === 6 ? 'All our classes' : `${list.length} choices ${A[3]}`}</p>
+    <div class="cards">${list.map(c => `<a class="cc" href="${esc(c.link)}" ${ext} style="--k:${c.colour}${c.ink ? ';--i:' + c.ink : ''}"><div class="h"><b>${esc(c.name)}</b><small>${esc(c.age)}</small></div>
+      <div class="b">${esc(c.about)}<div class="m">${c.when ? `<span>${esc(c.when)}</span>` : ''}${c.price ? `<b>${esc(c.price)}</b> ` : ''}${esc(c.per)}</div><div class="g">${esc(c.button)}</div></div></a>`).join('')}</div>`;
+}
 function viewBook(){
-  return `<h2 class="vh">Which class is right for you?</h2><p class="vsub">Tap a class to see times and spaces, and book on JustGo.</p>
-    <div class="tiles">${D.tiles.map(t => `<a class="tile" href="${esc(t.link)}" ${ext}><div class="im" style="background-image:url('${esc(t.image)}')"></div>
-      <div class="lbl">${esc(t.name)}<small>${t.age ? esc(t.age) : '&nbsp;'}</small></div></a>`).join('')}</div>
+  const S = D.season, n = new Date(), today = [n.getFullYear(), ('0' + (n.getMonth() + 1)).slice(-2), ('0' + n.getDate()).slice(-2)].join('-');
+  return `<section class="hero"><div><h2>Gymnastics in Redbourn for ages 2 to 16</h2><p>From first forward roll to squad, with over 1,500 members enjoying the journey.</p></div>
+      <img src="img/home/hero-app.jpg" alt="SAADI gymnasts celebrating together at a competition"></section>
+    <h2 class="sec">Book a session</h2><p>Pay as you go. Sessions can sell out, so book ahead to be sure of a place.</p>
+    <div class="qk">${D.quick.map(q => `<a href="${esc(q.link)}" ${ext}><b>${esc(q.name)}</b><span class="p">${esc(q.price)}</span><span class="a">${esc(q.age)}</span><span class="w">${esc(q.when)}</span><span class="g">Book now</span></a>`).join('')}</div>
+    ${S && today <= S.until ? `<section class="xm"><div class="sn" aria-hidden="true"></div><div class="lt" aria-hidden="true"></div><div class="lt b" aria-hidden="true"></div><h2>${esc(S.title)}</h2><p class="dt">${esc(S.dates)}</p>
+      <div class="rw">${S.items.map(s => `<a href="${esc(s.link)}" ${ext}><span class="e" aria-hidden="true">${s.icon}</span><span class="t"><b>${esc(s.name)}</b>${esc(s.when)}</span><span class="p">${esc(s.button)}</span></a>`).join('')}</div></section>` : ''}
+    <h2 class="sec">How old is your child?</h2>
+    <div class="ages" role="group" aria-label="Choose an age">${AGES.map((a, i) => `<button data-age="${i}" class="${i === age ? 'on' : ''}" aria-pressed="${i === age}">${a[0]}</button>`).join('')}</div>
+    <div id="cards">${classCards()}</div>
     <p class="tip">Bookings open in JustGo (MyBG), British Gymnastics' booking system. <a href="${esc(D.allClasses)}" ${ext}>See all classes</a></p>`;
 }
 
@@ -267,6 +309,9 @@ function render(){
   document.getElementById('tabs').innerHTML = TABS.map(([k, l]) => `<a href="#${k}" class="${k === t ? 'on' : ''}" ${k === t ? 'aria-current="page"' : ''}>${svg(ICONS[k], 26)}<b>${l}</b></a>`).join('');
   const v = document.getElementById('view');
   v.innerHTML = ({ book: viewBook, timetable: viewTimetable, prices: viewPrices, terms: viewTerms }[t])() + FOOT;
+  v.querySelectorAll('[data-age]').forEach(b => b.onclick = () => { age = +b.dataset.age;
+    v.querySelectorAll('[data-age]').forEach(x => { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', x === b); });
+    document.getElementById('cards').innerHTML = classCards(); });
   v.querySelectorAll('[data-day]').forEach(b => b.onclick = () => { ttDay = +b.dataset.day; render(); });
   v.querySelectorAll('[data-type]').forEach(b => b.onclick = () => { ttType = b.dataset.type; render(); });
 }
