@@ -27,11 +27,11 @@
 
     // colour = a pathway-style colour for the row marker
     prices: [
-      { name: 'Play Gym', price: '£5', note: 'booked in advance, £6 on the door', colour: '#E84187' },
-      { name: 'Parent & Child', price: '£8', note: 'per class, paid termly, or £9 pay as you go', colour: '#E84187' },
-      { name: 'Pre-School', price: '£10', note: 'per class, paid termly, or £11 pay as you go', colour: '#E84187' },
+      { name: 'Play Gym', price: '£5', note: 'a session, pay as you go', colour: '#E84187' },
+      { name: 'Parent & Child', price: '£9', note: 'a session, pay as you go', colour: '#E84187' },
+      { name: 'Pre-School', price: '£11', note: 'a session, pay as you go. Saturdays: £110 for the Spring term', colour: '#E84187' },
       { name: 'Recreational', price: '£15', note: 'per class, paid termly', colour: '#E88230' },
-      { name: 'Novice', price: '£17', note: 'per 1¼-hour class, paid termly', colour: '#0071B3' },
+      { name: 'Novice', price: 'Monthly', note: 'payment for a 1¼-hour class each week (trial £17)', colour: '#0071B3' },
       { name: 'Novice Plus (boys and girls, 7-13)', price: '£92', note: 'a month for a 2-hour class (trial £22)', colour: '#0071B3' },
       { name: 'Youth Gym', price: '£16', note: 'pay as you go', colour: '#01AFB8' },
       { name: 'SEN Play Gym', price: '£5', note: 'per session, pay as you go', colour: '#6AA525' },
