@@ -32,7 +32,7 @@
       { name: 'Pre-School', price: '£10', note: 'per class, paid termly, or £11 pay as you go', colour: '#E84187' },
       { name: 'Recreational', price: '£15', note: 'per class, paid termly', colour: '#E88230' },
       { name: 'Novice', price: '£17', note: 'per 1¼-hour class, paid termly', colour: '#0071B3' },
-      { name: 'Novice Plus (boys 7–11)', price: '£92', note: 'a month for a 2-hour Saturday class (trial £22)', colour: '#0071B3' },
+      { name: 'Novice Plus (boys and girls)', price: '£92', note: 'a month for a 2-hour class (trial £22)', colour: '#0071B3' },
       { name: 'Youth Gym', price: '£16', note: 'pay as you go', colour: '#01AFB8' },
       { name: 'SEN Play Gym', price: '£5', note: 'per session, pay as you go', colour: '#6AA525' },
       { name: 'Home Education', price: '£10', note: 'per session, pay as you go', colour: '#6AA525' },
