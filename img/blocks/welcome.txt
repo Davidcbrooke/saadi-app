@@ -1,0 +1,193 @@
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@700;900&family=Roboto:wght@400;500;700&display=swap">
+<style>
+.Site,.Site-inner{overflow-x:clip}
+.Main--page,.Main-content,.Content-outer{padding-top:0!important;padding-bottom:0!important}.Main-content .sqs-block-code{padding-top:0!important;padding-bottom:0!important}
+.sh{width:100vw;margin-left:calc(50% - 50vw);box-sizing:border-box;font:17px/1.5 Roboto,Arial,sans-serif;color:#2C0E40;background:#fff;letter-spacing:0;text-align:left}
+.sh *{box-sizing:border-box}.sh h1,.sh h2,.sh h3,.sh p,.sh li,.sh a,.sh blockquote,.sh label{letter-spacing:0;text-transform:none;font-style:normal}
+.sh h1,.sh h2,.sh h3{color:inherit;font-family:'Roboto Condensed', Arial, sans-serif;font-weight:900}.sh h1,.sh h2{text-transform:uppercase!important}.sh p,.sh blockquote,.sh li,.sh address{font-family:Roboto,Arial,sans-serif;color:inherit;font-size:17px;line-height:1.5}
+.sh blockquote:before,.sh blockquote:after{content:none}.sh a{border-bottom-width:0}.sh ol li p{margin:0}
+.sh input[name=sh-age]{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
+.sh-ages{display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));gap:10px}
+.sh-ages label{font:900 24px/64px 'Roboto Condensed', Arial, sans-serif;text-align:center;border-radius:10px;cursor:pointer;border:2px solid #5E2183;background:#fff;color:#5E2183;margin:0}
+.sh .sh-sum{margin:26px 0 16px;font-size:19px;font-weight:700}.sh-sum span{display:none}
+.sh-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:20px}
+.sh .c{border:1px solid #DCD0E4;border-radius:12px;overflow:hidden;display:flex;flex-direction:column}.sh .cb{padding:18px 20px 20px;display:flex;flex-direction:column;gap:12px;flex:1}
+.sh .btn{background:#5E2183;color:#fff;text-decoration:none;text-align:center;font-weight:700;line-height:48px;border-radius:8px}.sh .pt{display:flex;align-items:center;gap:14px}
+#sh-a0:checked~.sh-ages .l0{background:#5E2183;color:#fff}#sh-a0:focus-visible~.sh-ages .l0{outline:3px solid #D6006F;outline-offset:2px}#sh-a0:checked~.sh-sum .s0{display:inline}#sh-a0:checked~.sh-grid .c:not(.b0){display:none}
+#sh-a1:checked~.sh-ages .l1{background:#5E2183;color:#fff}#sh-a1:focus-visible~.sh-ages .l1{outline:3px solid #D6006F;outline-offset:2px}#sh-a1:checked~.sh-sum .s1{display:inline}#sh-a1:checked~.sh-grid .c:not(.b1){display:none}
+#sh-a2:checked~.sh-ages .l2{background:#5E2183;color:#fff}#sh-a2:focus-visible~.sh-ages .l2{outline:3px solid #D6006F;outline-offset:2px}#sh-a2:checked~.sh-sum .s2{display:inline}#sh-a2:checked~.sh-grid .c:not(.b2){display:none}
+#sh-a3:checked~.sh-ages .l3{background:#5E2183;color:#fff}#sh-a3:focus-visible~.sh-ages .l3{outline:3px solid #D6006F;outline-offset:2px}#sh-a3:checked~.sh-sum .s3{display:inline}#sh-a3:checked~.sh-grid .c:not(.b3){display:none}
+#sh-a4:checked~.sh-ages .l4{background:#5E2183;color:#fff}#sh-a4:focus-visible~.sh-ages .l4{outline:3px solid #D6006F;outline-offset:2px}#sh-a4:checked~.sh-sum .s4{display:inline}#sh-a4:checked~.sh-grid .c:not(.b4){display:none}
+#sh-a5:checked~.sh-ages .l5{background:#5E2183;color:#fff}#sh-a5:focus-visible~.sh-ages .l5{outline:3px solid #D6006F;outline-offset:2px}#sh-a5:checked~.sh-sum .s5{display:inline}#sh-a5:checked~.sh-grid .c:not(.b5){display:none}
+#sh-a6:checked~.sh-ages .l6{background:#5E2183;color:#fff}#sh-a6:focus-visible~.sh-ages .l6{outline:3px solid #D6006F;outline-offset:2px}#sh-a6:checked~.sh-sum .s6{display:inline}#sh-a6:checked~.sh-grid .c:not(.b6){display:none}
+
+.sh .xm{position:relative;overflow:hidden;flex:1 1 100%;min-width:0;color:#fff;border-radius:12px;padding:74px 22px 150px;background:radial-gradient(circle at 50% 0,#C8172F,#A30F24 55%,#7D0A1B)}
+.sh .xm>*{position:relative}.sh .xm .lt,.sh .xm .sn,.sh .xm .sc{position:absolute;left:0;right:0;pointer-events:none}
+.xm .lt{top:0;height:60px;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2260%22%3E%3Cpath%20d%3D%22M0%2012Q80%2052%20160%2012%22%20fill%3D%22none%22%20stroke%3D%22%230E3B22%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2216%22%20y%3D%2220%22%20width%3D%228%22%20height%3D%227%22%20rx%3D%222%22%20fill%3D%22%230E3B22%22/%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2234%22%20r%3D%2213%22%20fill%3D%22%23FBD43A%22%20opacity%3D%22.28%22/%3E%3Cellipse%20cx%3D%2220%22%20cy%3D%2234%22%20rx%3D%226.5%22%20ry%3D%229%22%20fill%3D%22%23FBD43A%22/%3E%3Crect%20x%3D%2296%22%20y%3D%2231%22%20width%3D%228%22%20height%3D%227%22%20rx%3D%222%22%20fill%3D%22%230E3B22%22/%3E%3Ccircle%20cx%3D%22100%22%20cy%3D%2245%22%20r%3D%2213%22%20fill%3D%22%234CC3FF%22%20opacity%3D%22.28%22/%3E%3Cellipse%20cx%3D%22100%22%20cy%3D%2245%22%20rx%3D%226.5%22%20ry%3D%229%22%20fill%3D%22%234CC3FF%22/%3E%3C/svg%3E") repeat-x}.xm .lt.b{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2260%22%3E%3Crect%20x%3D%2256%22%20y%3D%2231%22%20width%3D%228%22%20height%3D%227%22%20rx%3D%222%22%20fill%3D%22%230E3B22%22/%3E%3Ccircle%20cx%3D%2260%22%20cy%3D%2245%22%20r%3D%2213%22%20fill%3D%22%237BD13A%22%20opacity%3D%22.28%22/%3E%3Cellipse%20cx%3D%2260%22%20cy%3D%2245%22%20rx%3D%226.5%22%20ry%3D%229%22%20fill%3D%22%237BD13A%22/%3E%3Crect%20x%3D%22136%22%20y%3D%2220%22%20width%3D%228%22%20height%3D%227%22%20rx%3D%222%22%20fill%3D%22%230E3B22%22/%3E%3Ccircle%20cx%3D%22140%22%20cy%3D%2234%22%20r%3D%2213%22%20fill%3D%22%23FF8AC2%22%20opacity%3D%22.28%22/%3E%3Cellipse%20cx%3D%22140%22%20cy%3D%2234%22%20rx%3D%226.5%22%20ry%3D%229%22%20fill%3D%22%23FF8AC2%22/%3E%3C/svg%3E")}
+.xm .sn{top:0;bottom:0;opacity:.75;background-image:radial-gradient(circle,#fff 2.5px,transparent 3px),radial-gradient(circle,#fff 1.6px,transparent 2.1px),radial-gradient(circle,#fff 3.4px,transparent 3.9px);background-size:130px 130px,90px 90px,210px 210px;background-position:20px 10px,50px 60px,110px 30px}
+.xm .sc{bottom:0;height:140px}.xm .sc svg{position:absolute;bottom:0;display:block}
+.sh .xm h3{margin:0;font-size:clamp(38px,5vw,56px);line-height:1;text-align:center;text-transform:uppercase}.sh .xm .dt{margin:8px 0 20px;text-align:center;font-weight:700;font-size:20px;color:#FFE27A}
+.sh .xm .rw{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:12px}
+.sh .xm .rw a{color:#2C0E40;background:#fff;border-radius:12px;text-decoration:none;padding:12px 14px;display:flex;align-items:center;gap:12px}
+.xm .rw .e{flex:none;font-size:30px;line-height:1}.xm .rw .t{flex:1;min-width:0;font-size:16px;line-height:1.4}.xm .rw .t b{display:block;font-size:19px}
+.xm .rw .p{flex:none;background:#146B3A;color:#fff;font-weight:700;border-radius:8px;padding:0 14px;line-height:46px}
+@media (max-width:640px){.xm .wide{display:none!important}.sh .xm{padding-left:12px;padding-right:12px}.xm .sc svg.tr{width:84px;height:107px}.sh .xm .rw a{padding:12px 10px;gap:9px}.xm .rw .e{font-size:24px}.xm .rw .t b{font-size:18px;line-height:1.25}.xm .rw .p{padding:0 10px}}
+@media (prefers-reduced-motion:no-preference){.xm .lt{animation:xt 1.8s ease-in-out infinite}.xm .lt.b{animation-delay:-.9s}.xm .sn{animation:xs 14s linear infinite}
+@keyframes xt{50%{filter:brightness(.72)}}@keyframes xs{to{background-position:20px 270px,50px 240px,110px 450px}}}
+</style>
+<div class="sh"><div aria-hidden="true" style="display:flex;height:8px"><i style="flex:1;background:#E84187"></i><i style="flex:1;background:#FBD43A"></i><i style="flex:1;background:#E8822F"></i><i style="flex:1;background:#0073B3"></i><i style="flex:1;background:#00AEB7"></i><i style="flex:1;background:#6BA526"></i><i style="flex:1;background:#8F286B"></i></div>
+<section style="background: #2C0E40; color: #fff; display: flex; flex-wrap: wrap">
+<div style="flex: 1 1 400px; min-width: 0; box-sizing: border-box; padding: 48px 32px 48px max(24px, calc((100% - 1192px) / 2)); display: flex; flex-direction: column; justify-content: center">
+<h1 style="margin: 0; font-family: 'Roboto Condensed', Arial, sans-serif; font-weight: 900; font-size: clamp(44px, 5.2vw, 72px); line-height: 1; text-transform: uppercase; text-wrap: balance">Gymnastics in Redbourn for ages 2 to 16</h1>
+<p style="margin: 18px 0 28px; font-size: 20px; max-width: 480px">From first forward roll to squad, with over 1,500 members enjoying the journey.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px">
+<a href="#sh-classes" style="background: #D6006F; color: #fff; text-decoration: none; font-weight: 700; font-size: 18px; padding: 0 30px; line-height: 56px; border-radius: 8px">Find a class</a>
+<a href="#sh-first" style="border: 2px solid #fff; color: #fff; text-decoration: none; font-weight: 700; font-size: 18px; padding: 0 26px; line-height: 52px; border-radius: 8px">How trials work</a>
+</div>
+</div>
+<div style="flex: 1.35 1 380px; min-width: 0; min-height: clamp(280px, 36vw, 500px); position: relative">
+<img src="https://app.saadigymnastics.co.uk/img/home/hero.jpg" alt="SAADI gymnasts cheering and hugging a team-mate at a competition" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 28% 40%">
+</div>
+</section>
+
+<section id="sh-book" style="background: #F4EEF8">
+<div style="max-width: 1240px; margin: 0 auto; padding: 48px 24px 56px; box-sizing: border-box">
+<h2 style="margin: 0 0 6px; font-family: 'Roboto Condensed', Arial, sans-serif; font-weight: 900; font-size: clamp(34px, 4.4vw, 54px); line-height: 1.02; text-transform: uppercase">Book a session</h2>
+<p style="margin: 0 0 24px; font-size: 19px">Pay as you go. Sessions can sell out, so book ahead to be sure of a place.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+<div style="flex: 1 1 100%; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px">
+<a href="https://mybg.british-gymnastics.org/Workbench/i/r/public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/discipline/4FA2D2C5-62FC-4C62-81E2-DD7DA9EA0D22" style="background: #E84187; color: #1F0A2E; text-decoration: none; border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 4px; box-sizing: border-box">
+<span style="font-family: 'Roboto Condensed', Arial, sans-serif; font-weight: 900; font-size: 30px; line-height: 1.05">Play Gym</span>
+<span style="font-weight: 700">0 to 5 years</span>
+<span>Mon to Fri and Sun</span>
+<span style="margin-top: auto; padding-top: 14px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px"><span style="font-family: 'Roboto Condensed', Arial, sans-serif; font-weight: 900; font-size: 34px; line-height: 1">£5</span><span style="background: #2C0E40; color: #fff; font-weight: 700; border-radius: 8px; padding: 0 18px; line-height: 46px">Book now</span></span>
+</a>
+<a href="https://mybg.british-gymnastics.org/Workbench/i/r/public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/discipline/B05472D9-8999-405F-BAE1-73562EF07B86" style="background: #E84187; color: #1F0A2E; text-decoration: none; border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 4px; box-sizing: border-box">
+<span style="font-family: 'Roboto Condensed', Arial, sans-serif; font-weight: 900; font-size: 30px; line-height: 1.05">Parent &amp; Child</span>
+<span style="font-weight: 700">2 to 3 years</span>
+<span>Mon, Wed and Fri</span>
+<span style="margin-top: auto; padding-top: 14px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px"><span style="font-family: 'Roboto Condensed', Arial, sans-serif; font-weight: 900; font-size: 34px; line-height: 1">£9</span><span style="background: #2C0E40; color: #fff; font-weight: 700; border-radius: 8px; padding: 0 18px; line-height: 46px">Book now</span></span>
+</a>
+<a href="https://mybg.british-gymnastics.org/Workbench/i/r/public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/discipline/B8DD35F6-E561-4C72-BA20-D44583918D49" style="background: #E84187; color: #1F0A2E; text-decoration: none; border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 4px; box-sizing: border-box">
+<span style="font-family: 'Roboto Condensed', Arial, sans-serif; font-weight: 900; font-size: 30px; line-height: 1.05">Pre-School</span>
+<span style="font-weight: 700">3 to 4 years</span>
+<span>Mon, Tue, Wed and Fri</span>
+<span style="margin-top: auto; padding-top: 14px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px"><span style="font-family: 'Roboto Condensed', Arial, sans-serif; font-weight: 900; font-size: 34px; line-height: 1">£11</span><span style="background: #2C0E40; color: #fff; font-weight: 700; border-radius: 8px; padding: 0 18px; line-height: 46px">Book now</span></span>
+</a>
+</div>
+<div class="xm"><div class="sn" aria-hidden="true"></div><div class="lt" aria-hidden="true"></div><div class="lt b" aria-hidden="true"></div><h3>Christmas at SAADI</h3><p class="dt">21 to 23 December</p><div class="rw"><a href="https://mybg.british-gymnastics.org/weblets/Load/ClassBookings/4e3711f6-74cc-47bc-b44a-9088000adaf6/B0DF64DC-1886-452A-8CA0-7A014813207E/agegroup/408"><span class="e" aria-hidden="true">🎄</span><span class="t"><b>Christmas Play Gym</b>Mon, Tue and Wed, 9:30am. 3 months to 7 years</span><span class="p">Book £5</span></a>
+<a href="https://mybg.british-gymnastics.org/Workbench/i/r/public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/discipline/4FA2D2C5-62FC-4C62-81E2-DD7DA9EA0D22"><span class="e" aria-hidden="true">🤸</span><span class="t"><b>Older Free Gym</b>Wed, 11am to 12:30pm. 5 to 12 years</span><span class="p">Book £7</span></a>
+<a href="https://mybg.british-gymnastics.org/Workbench/i/r/public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/discipline/CEF89072-AF9E-4FEF-90C2-FF2F2C25FE18"><span class="e" aria-hidden="true">⛄</span><span class="t"><b>SEN Christmas Play Gym</b>Wed, 1pm. 0 to 12 years</span><span class="p">Book £5</span></a>
+<a href="https://mybg.british-gymnastics.org/Workbench/i/r/public/ClassBookingsPublic/details/4363D3A0-B124-4226-BD96-9404A51D8F54"><span class="e" aria-hidden="true">🎁</span><span class="t"><b>Christmas Holiday Camp</b>Mon and Tue, 11am to 3pm. 4 to 14 years</span><span class="p">Book £30</span></a>
+</div><div class="sc" aria-hidden="true"><svg width="100%" height="70" viewBox="0 0 1200 70" preserveAspectRatio="none"><path d="M0 34Q200 0 420 26T820 22T1200 30V70H0Z" fill="#E6EEF7"/></svg><svg class="tr" width="110" height="140" viewBox="0 0 110 140" style="left:6px"><g transform="translate(52 22) scale(1)"><rect x="-6" y="88" width="12" height="18" fill="#5B3416"/><path d="M0 0 26 36H14L36 64H22L46 92H-46L-22 64H-36L-14 36H-26Z" fill="#146B3A"/><path d="M0 0 13 18Q0 25-13 18Z" fill="#fff"/><path d="m0-15 4 9 10 1-7 7 2 10-9-5-9 5 2-10-7-7 10-1Z" fill="#FBD43A"/><circle cx="-9" cy="44" r="4.5" fill="#FF8AC2"/><circle cx="12" cy="56" r="4.5" fill="#4CC3FF"/><circle cx="-18" cy="78" r="4.5" fill="#FBD43A"/><circle cx="20" cy="80" r="4.5" fill="#E8822F"/></g></svg><svg class="wide" width="190" height="140" viewBox="0 0 190 140" style="left:120px"><g transform="translate(40 52) scale(0.72)"><rect x="-6" y="88" width="12" height="18" fill="#5B3416"/><path d="M0 0 26 36H14L36 64H22L46 92H-46L-22 64H-36L-14 36H-26Z" fill="#146B3A"/><path d="M0 0 13 18Q0 25-13 18Z" fill="#fff"/><path d="m0-15 4 9 10 1-7 7 2 10-9-5-9 5 2-10-7-7 10-1Z" fill="#FBD43A"/><circle cx="-9" cy="44" r="4.5" fill="#FF8AC2"/><circle cx="12" cy="56" r="4.5" fill="#4CC3FF"/><circle cx="-18" cy="78" r="4.5" fill="#FBD43A"/><circle cx="20" cy="80" r="4.5" fill="#E8822F"/></g><g transform="translate(90 84)"><rect width="38" height="30" rx="3" fill="#FBD43A"/><rect x="15" width="8" height="30" fill="#C8172F"/><rect y="10" width="38" height="6" fill="#C8172F"/><path d="M19 0C6-16-2-3 19 0 40-3 32-16 19 0Z" fill="none" stroke="#C8172F" stroke-width="4"/></g><g transform="translate(134 87)"><rect width="38" height="30" rx="3" fill="#0073B3"/><rect x="15" width="8" height="30" fill="#fff"/><rect y="10" width="38" height="6" fill="#fff"/><path d="M19 0C6-16-2-3 19 0 40-3 32-16 19 0Z" fill="none" stroke="#fff" stroke-width="4"/></g></svg><svg width="200" height="140" viewBox="0 0 200 140" style="left:50%;margin-left:-100px"><path d="M42 98 30 134M158 98l12 36" stroke="#5E2183" stroke-width="8" stroke-linecap="round"/><rect x="18" y="88" width="164" height="12" rx="4" fill="#E2B47A"/><path d="M78 56 42 40M122 56l36-16" stroke="#E2B47A" stroke-width="4" stroke-linecap="round"/><circle cx="100" cy="66" r="23" fill="#fff"/><circle cx="100" cy="33" r="16" fill="#fff"/><circle cx="94" cy="31" r="2.2" fill="#2C0E40"/><circle cx="106" cy="31" r="2.2" fill="#2C0E40"/><path d="m100 35 13 4-13 2Z" fill="#E8822F"/><path d="M85 47q15 8 30 0l1 6q-16 8-32 0Z" fill="#00AEB7"/><circle cx="100" cy="64" r="2.5" fill="#2C0E40"/><circle cx="100" cy="74" r="2.5" fill="#2C0E40"/><path d="M85 22Q92-2 122 12 110 10 115 22Z" fill="#E8283F"/><rect x="82" y="18" width="36" height="7" rx="3.5" fill="#fff"/><circle cx="123" cy="13" r="5" fill="#fff"/></svg><svg class="wide" width="190" height="140" viewBox="0 0 190 140" style="right:120px"><g transform="translate(20 87)"><rect width="38" height="30" rx="3" fill="#E84187"/><rect x="15" width="8" height="30" fill="#fff"/><rect y="10" width="38" height="6" fill="#fff"/><path d="M19 0C6-16-2-3 19 0 40-3 32-16 19 0Z" fill="none" stroke="#fff" stroke-width="4"/></g><g transform="translate(64 84)"><rect width="38" height="30" rx="3" fill="#6BA526"/><rect x="15" width="8" height="30" fill="#FBD43A"/><rect y="10" width="38" height="6" fill="#FBD43A"/><path d="M19 0C6-16-2-3 19 0 40-3 32-16 19 0Z" fill="none" stroke="#FBD43A" stroke-width="4"/></g><g transform="translate(150 52) scale(0.72)"><rect x="-6" y="88" width="12" height="18" fill="#5B3416"/><path d="M0 0 26 36H14L36 64H22L46 92H-46L-22 64H-36L-14 36H-26Z" fill="#146B3A"/><path d="M0 0 13 18Q0 25-13 18Z" fill="#fff"/><path d="m0-15 4 9 10 1-7 7 2 10-9-5-9 5 2-10-7-7 10-1Z" fill="#FBD43A"/><circle cx="-9" cy="44" r="4.5" fill="#FF8AC2"/><circle cx="12" cy="56" r="4.5" fill="#4CC3FF"/><circle cx="-18" cy="78" r="4.5" fill="#FBD43A"/><circle cx="20" cy="80" r="4.5" fill="#E8822F"/></g></svg><svg class="tr" width="110" height="140" viewBox="0 0 110 140" style="right:6px"><g transform="translate(58 22) scale(1)"><rect x="-6" y="88" width="12" height="18" fill="#5B3416"/><path d="M0 0 26 36H14L36 64H22L46 92H-46L-22 64H-36L-14 36H-26Z" fill="#146B3A"/><path d="M0 0 13 18Q0 25-13 18Z" fill="#fff"/><path d="m0-15 4 9 10 1-7 7 2 10-9-5-9 5 2-10-7-7 10-1Z" fill="#FBD43A"/><circle cx="-9" cy="44" r="4.5" fill="#FF8AC2"/><circle cx="12" cy="56" r="4.5" fill="#4CC3FF"/><circle cx="-18" cy="78" r="4.5" fill="#FBD43A"/><circle cx="20" cy="80" r="4.5" fill="#E8822F"/></g></svg><svg width="100%" height="34" viewBox="0 0 1200 34" preserveAspectRatio="none"><path d="M0 16Q160 0 330 12T700 10T1200 8V34H0Z" fill="#fff"/></svg></div></div>
+</div>
+</div>
+</section>
+
+<section id="sh-classes" style="max-width: 1240px; margin: 0 auto; padding: 72px 24px; box-sizing: border-box">
+<h2 style="margin: 0 0 22px; font-family: 'Roboto Condensed', Arial, sans-serif; font-weight: 900; font-size: clamp(34px, 4.4vw, 54px); line-height: 1.02; text-transform: uppercase">How old is your child?</h2>
+<input type="radio" name="sh-age" id="sh-a0"><input type="radio" name="sh-age" id="sh-a1"><input type="radio" name="sh-age" id="sh-a2"><input type="radio" name="sh-age" id="sh-a3"><input type="radio" name="sh-age" id="sh-a4"><input type="radio" name="sh-age" id="sh-a5"><input type="radio" name="sh-age" id="sh-a6" checked><div class="sh-ages" role="group" aria-label="Choose an age"><label for="sh-a0" class="l0">Under 2</label><label for="sh-a1" class="l1">2</label><label for="sh-a2" class="l2">3</label><label for="sh-a3" class="l3">4 to 5</label><label for="sh-a4" class="l4">6 to 10</label><label for="sh-a5" class="l5">11 to 16</label><label for="sh-a6" class="l6">Show all</label></div><p class="sh-sum"><span class="s0">2 classes for under 2s</span><span class="s1">3 classes for age 2</span><span class="s2">4 classes for age 3</span><span class="s3">4 classes for age 4 to 5</span><span class="s4">4 classes for age 6 to 10</span><span class="s5">5 classes for age 11 to 16</span><span class="s6">All our main classes</span></p><div class="sh-grid"><article class="c b0 b1 b2 b3 b6"><div style="background:#E84187;color:#1F0A2E;padding:16px 20px"><h3 style="margin:0;font:900 28px/1.1 'Roboto Condensed', Arial, sans-serif;color:#1F0A2E">Play Gym</h3><div style="font-weight:700">0 to 5 years</div></div>
+<div class="cb"><p style="margin:0">Soft-play gymnastics you explore together.</p><div style="margin-top:auto;border-top:1px solid #E8DFEE;padding-top:12px"><div style="font-size:16px;color:#574266">Mon to Fri and Sun, 1¼ hours or more</div><div><span style="font:900 32px 'Roboto Condensed', Arial, sans-serif">£5</span> <span style="font-size:16px;color:#574266">a session</span></div></div>
+<a class="btn" href="https://mybg.british-gymnastics.org/Workbench/i/r/public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/discipline/4FA2D2C5-62FC-4C62-81E2-DD7DA9EA0D22">Book a session</a></div></article>
+<article class="c b1 b2 b6"><div style="background:#E84187;color:#1F0A2E;padding:16px 20px"><h3 style="margin:0;font:900 28px/1.1 'Roboto Condensed', Arial, sans-serif;color:#1F0A2E">Parent &amp; Child</h3><div style="font-weight:700">2 to 3 years</div></div>
+<div class="cb"><p style="margin:0">You join in while they build confidence and balance.</p><div style="margin-top:auto;border-top:1px solid #E8DFEE;padding-top:12px"><div style="font-size:16px;color:#574266">Mon, Wed and Fri, 45 minutes</div><div><span style="font:900 32px 'Roboto Condensed', Arial, sans-serif">£9</span> <span style="font-size:16px;color:#574266">a session</span></div></div>
+<a class="btn" href="https://mybg.british-gymnastics.org/Workbench/i/r/public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/discipline/B05472D9-8999-405F-BAE1-73562EF07B86">Book a session</a></div></article>
+<article class="c b2 b3 b6"><div style="background:#E84187;color:#1F0A2E;padding:16px 20px"><h3 style="margin:0;font:900 28px/1.1 'Roboto Condensed', Arial, sans-serif;color:#1F0A2E">Pre-School</h3><div style="font-weight:700">3 to 4 years</div></div>
+<div class="cb"><p style="margin:0">First shapes, jumps and rolls, through play.</p><div style="margin-top:auto;border-top:1px solid #E8DFEE;padding-top:12px"><div style="font-size:16px;color:#574266">Mon, Tue, Wed, Fri and Sat, 45 minutes</div><div><span style="font:900 32px 'Roboto Condensed', Arial, sans-serif">£11</span> <span style="font-size:16px;color:#574266">a session. Saturdays are booked by the term</span></div></div>
+<a class="btn" href="https://mybg.british-gymnastics.org/Workbench/i/r/public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/discipline/B8DD35F6-E561-4C72-BA20-D44583918D49">Book a session</a></div></article>
+<article class="c b3 b4 b5 b6"><div style="background:#E8822F;color:#1F0A2E;padding:16px 20px"><h3 style="margin:0;font:900 28px/1.1 'Roboto Condensed', Arial, sans-serif;color:#1F0A2E">Recreational</h3><div style="font-weight:700">4 to 16 years</div></div>
+<div class="cb"><p style="margin:0">Strength, coordination and core skills, grouped by school year.</p><div style="margin-top:auto;border-top:1px solid #E8DFEE;padding-top:12px"><div style="font-size:16px;color:#574266">Every day, 1 hour</div><div><span style="font:900 32px 'Roboto Condensed', Arial, sans-serif">£15</span> <span style="font-size:16px;color:#574266">a class</span></div></div>
+<a class="btn" href="https://mybg.british-gymnastics.org/Workbench/i/r/public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/discipline/4E5144A9-20E6-4321-A289-18A12F8645C9">Book a trial</a></div></article>
+<article class="c b4 b5 b6"><div style="background:#FBD43A;color:#1F0A2E;padding:16px 20px"><h3 style="margin:0;font:900 28px/1.1 'Roboto Condensed', Arial, sans-serif;color:#1F0A2E">Novice</h3><div style="font-weight:700">6 to 12 years</div></div>
+<div class="cb"><p style="margin:0">Extra time to polish technique. Entry is by trial.</p><div style="margin-top:auto;border-top:1px solid #E8DFEE;padding-top:12px"><div style="font-size:16px;color:#574266">Mon to Fri and Sun, 1¼ hours</div><div><span style="font:900 32px 'Roboto Condensed', Arial, sans-serif">£17</span> <span style="font-size:16px;color:#574266">trial, then £71 a month</span></div></div>
+<a class="btn" href="https://www.saadigymnastics.co.uk/squadtrialsmailinglist">Ask about trials</a></div></article>
+<article class="c b4 b5 b6"><div style="background:#00AEB7;color:#1F0A2E;padding:16px 20px"><h3 style="margin:0;font:900 28px/1.1 'Roboto Condensed', Arial, sans-serif;color:#1F0A2E">Novice Plus</h3><div style="font-weight:700">7 to 13 years</div></div>
+<div class="cb"><p style="margin:0">More training for boys and girls who are ready after Novice.</p><div style="margin-top:auto;border-top:1px solid #E8DFEE;padding-top:12px"><div style="font-size:16px;color:#574266">Thu, and Sat for boys, 2 hours</div><div><span style="font:900 32px 'Roboto Condensed', Arial, sans-serif">£22</span> <span style="font-size:16px;color:#574266">trial, then £92 a month</span></div></div>
+<a class="btn" href="https://www.saadigymnastics.co.uk/squadtrialsmailinglist">Ask about trials</a></div></article>
+<article class="c b5 b6"><div style="background:#8F286B;color:#fff;padding:16px 20px"><h3 style="margin:0;font:900 28px/1.1 'Roboto Condensed', Arial, sans-serif;color:#fff">Youth Gym</h3><div style="font-weight:700">11 to 16 years</div></div>
+<div class="cb"><p style="margin:0">Train at your own pace alongside your friends.</p><div style="margin-top:auto;border-top:1px solid #E8DFEE;padding-top:12px"><div style="font-size:16px;color:#574266">Friday 6pm to 8pm</div><div><span style="font:900 32px 'Roboto Condensed', Arial, sans-serif">£16</span> <span style="font-size:16px;color:#574266">pay as you go</span></div></div>
+<a class="btn" href="https://mybg.british-gymnastics.org/Workbench/i/r/public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/discipline/DDB908AC-AA5C-443F-9535-E389D00241F8">Book a session</a></div></article>
+<article class="c b0 b1 b2 b3 b4 b5 b6"><div style="background:#6BA526;color:#1F0A2E;padding:16px 20px"><h3 style="margin:0;font:900 28px/1.1 'Roboto Condensed', Arial, sans-serif;color:#1F0A2E">SEN Play Gym</h3><div style="font-weight:700">0 to 13 years</div></div>
+<div class="cb"><p style="margin:0">A relaxed session for children with special educational needs.</p><div style="margin-top:auto;border-top:1px solid #E8DFEE;padding-top:12px"><div style="font-size:16px;color:#574266">Thursday 1pm to 2:15pm</div><div><span style="font:900 32px 'Roboto Condensed', Arial, sans-serif">£5</span> <span style="font-size:16px;color:#574266">a session</span></div></div>
+<a class="btn" href="https://mybg.british-gymnastics.org/Workbench/i/r/public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/discipline/CEF89072-AF9E-4FEF-90C2-FF2F2C25FE18">Book a session</a></div></article>
+</div><p style="margin: 24px 0 0">We also run Home Education sessions and One 2 One coaching. <a href="https://www.saadigymnastics.co.uk/our-classes" style="font-weight: 700">See every class</a></p>
+</section>
+
+<section id="sh-first" style="background: #F4EEF8">
+<div style="max-width: 1240px; margin: 0 auto; padding: 72px 24px; box-sizing: border-box">
+<h2 style="margin: 0 0 30px; font-family: 'Roboto Condensed', Arial, sans-serif; font-weight: 900; font-size: clamp(34px, 4.4vw, 54px); line-height: 1.02; text-transform: uppercase">Your first class</h2>
+<ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 32px">
+<li><div style="font: 900 64px/1 'Roboto Condensed', Arial, sans-serif; color: #D6006F">1</div><h3 style="margin: 8px 0 4px; font-size: 22px">Pick a class</h3><p style="margin: 0">Choose by age, then find a day and time that suits you.</p></li>
+<li><div style="font: 900 64px/1 'Roboto Condensed', Arial, sans-serif; color: #D6006F">2</div><h3 style="margin: 8px 0 4px; font-size: 22px">Book a trial</h3><p style="margin: 0">Book and pay for one session online. No need to commit to the term yet.</p></li>
+<li><div style="font: 900 64px/1 'Roboto Condensed', Arial, sans-serif; color: #D6006F">3</div><h3 style="margin: 8px 0 4px; font-size: 22px">Love it? Keep your place</h3><p style="margin: 0">Book the rest of the term within 24 hours so nobody else takes the space.</p></li>
+</ol>
+</div>
+</section>
+
+<section id="sh-pathway" style="background: #2C0E40; color: #fff">
+<div style="max-width: 1240px; margin: 0 auto; padding: 72px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 1 1 320px; min-width: 0">
+<img src="https://app.saadigymnastics.co.uk/img/home/leap.jpg" alt="A SAADI gymnast in a split leap above the beam" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: 30% 10%; border-radius: 12px; display: block">
+</div>
+<div style="flex: 1.3 1 340px; min-width: 0">
+<h2 style="margin: 0 0 12px; font-family: 'Roboto Condensed', Arial, sans-serif; font-weight: 900; font-size: clamp(34px, 4.4vw, 54px); line-height: 1.02; text-transform: uppercase">Room to grow, at their own pace</h2>
+<p style="margin: 0 0 22px; max-width: 560px">Some children come for fun. Some find they want more. There is always a next step if they want it.</p>
+<ol style="list-style: none; margin: 0 0 26px; padding: 0; display: flex; flex-direction: column; gap: 8px; font-weight: 700; font-size: 19px">
+<li style="background: #E84187; color: #1F0A2E; padding: 11px 18px; border-radius: 8px; width: 52%; box-sizing: border-box">Pre-School</li>
+<li style="background: #E8822F; color: #1F0A2E; padding: 11px 18px; border-radius: 8px; width: 64%; box-sizing: border-box">Recreational</li>
+<li style="background: #FBD43A; color: #1F0A2E; padding: 11px 18px; border-radius: 8px; width: 76%; box-sizing: border-box">Novice</li>
+<li style="background: #00AEB7; color: #1F0A2E; padding: 11px 18px; border-radius: 8px; width: 88%; box-sizing: border-box">Novice Plus</li>
+<li style="background: #fff; color: #1F0A2E; padding: 11px 18px; border-radius: 8px; width: 100%; box-sizing: border-box">Squads, by trial or invitation</li>
+</ol>
+<a href="https://www.saadigymnastics.co.uk/squadtrialsmailinglist" style="display: inline-block; border: 2px solid #fff; color: #fff; text-decoration: none; font-weight: 700; padding: 0 24px; line-height: 48px; border-radius: 8px">Join the squad trials list</a>
+</div>
+</div>
+</section>
+
+<section id="sh-about" style="max-width: 1240px; margin: 0 auto; padding: 72px 24px; box-sizing: border-box">
+<h2 style="margin: 0 0 28px; font-family: 'Roboto Condensed', Arial, sans-serif; font-weight: 900; font-size: clamp(34px, 4.4vw, 54px); line-height: 1.02; text-transform: uppercase">Why families choose SAADI</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 28px; margin-bottom: 40px">
+<div><div style="font: 900 60px/1 'Roboto Condensed', Arial, sans-serif; color: #5E2183">1,500+</div>members</div>
+<div><div style="font: 900 60px/1 'Roboto Condensed', Arial, sans-serif; color: #5E2183">Top 25</div>British Gymnastics club ranking</div>
+<div><div style="font: 900 60px/1 'Roboto Condensed', Arial, sans-serif; color: #5E2183">7 days</div>a week of classes</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px">
+<blockquote style="margin: 0; background: #F4EEF8; border-radius: 12px; padding: 24px; font-size: 19px">“Fantastic place with lovely people. My son is nearly 3 and he loves it. We both have a great time.”<footer style="margin-top: 12px; font-size: 16px; color: #574266">Aga, Google review</footer></blockquote>
+<blockquote style="margin: 0; background: #F4EEF8; border-radius: 12px; padding: 24px; font-size: 19px">“My 6 year old daughter loves this place. Thanks to the team at Saadi, lovely place, great venue and exceptional staff.”<footer style="margin-top: 12px; font-size: 16px; color: #574266">Kirstie, Google review</footer></blockquote>
+<blockquote style="margin: 0; background: #F4EEF8; border-radius: 12px; padding: 24px; font-size: 19px">“Having been at SAADI for two years now. I have witnessed how inclusive all the fantastic coaches are. How they make sure every child is developing no matter of their ability.”<footer style="margin-top: 12px; font-size: 16px; color: #574266">William, Google review</footer></blockquote>
+</div>
+</section>
+
+<section id="sh-parties">
+<img src="https://app.saadigymnastics.co.uk/img/home/gym-wide.jpg" alt="The SAADI gym, with beams, bars and a red sprung floor" style="width: 100%; height: clamp(220px, 30vw, 400px); object-fit: cover; display: block">
+<div style="display: flex; flex-wrap: wrap">
+<div style="flex: 1 1 340px; background: #FBD43A; color: #2C0E40; padding: 44px 32px; box-sizing: border-box">
+<h2 style="margin: 0 0 8px; font-family: 'Roboto Condensed', Arial, sans-serif; font-weight: 900; font-size: 42px; line-height: 1.05; text-transform: uppercase">Birthday parties</h2>
+<p style="margin: 0 0 20px; font-size: 19px">A party in a real gym for ages 5 and under. £300 per party.</p>
+<a href="https://www.saadigymnastics.co.uk/party-information" style="display: inline-block; background: #2C0E40; color: #fff; text-decoration: none; font-weight: 700; padding: 0 24px; line-height: 50px; border-radius: 8px">Book a party</a>
+</div>
+<div style="flex: 1 1 340px; background: #E8822F; color: #1F0A2E; padding: 44px 32px; box-sizing: border-box">
+<h2 style="margin: 0 0 8px; font-family: 'Roboto Condensed', Arial, sans-serif; font-weight: 900; font-size: 42px; line-height: 1.05; text-transform: uppercase">Holiday camps</h2>
+<p style="margin: 0 0 20px; font-size: 19px">Full days of gymnastics for ages 4 to 12, usually 10am to 3pm. £30 a day.</p>
+<a href="https://mybg.british-gymnastics.org/Workbench/i/r/public/ClassBookingsPublic/B0DF64DC-1886-452A-8CA0-7A014813207E/discipline/5CFED0E0-93D9-4CC1-BE5E-ADACEA0B8993" style="display: inline-block; background: #2C0E40; color: #fff; text-decoration: none; font-weight: 700; padding: 0 24px; line-height: 50px; border-radius: 8px">See camp dates</a>
+</div>
+</div>
+</section>
+
+<section id="sh-app" style="max-width: 1240px; margin: 0 auto; padding: 72px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between; align-items: center">
+<div style="flex: 1 1 340px">
+<h2 style="margin: 0 0 12px; font-family: 'Roboto Condensed', Arial, sans-serif; font-weight: 900; font-size: clamp(34px, 4.4vw, 54px); line-height: 1.02; text-transform: uppercase">Already a member?</h2>
+<p style="margin: 0 0 22px; font-size: 19px; max-width: 520px">Keep the timetable, prices and term dates in your pocket, and book in a couple of taps. Free for iPhone, Android and computer.</p>
+<a href="https://app.saadigymnastics.co.uk" style="display: inline-block; background: #D6006F; color: #fff; text-decoration: none; font-weight: 700; font-size: 18px; padding: 0 28px; line-height: 54px; border-radius: 8px">Get the SAADI app</a>
+</div>
+<address style="flex: 0 1 420px; font-style: normal; border-top: 4px solid #5E2183; padding-top: 20px">
+<h2 style="margin: 0 0 8px; font-size: 24px">Find us</h2>
+75 Dunstable Road, Redbourn, Hertfordshire, AL3 7PP<br>
+<a href="tel:01582794931" style="font-weight: 700; line-height: 44px">01582 794931</a><br>
+<a href="mailto:reception@saadigymnastics.co.uk" style="font-weight: 700; line-height: 44px">reception@saadigymnastics.co.uk</a>
+</address>
+</section>
+
+
+<div style="background:#22092F;color:#fff"><div style="max-width:1240px;margin:0 auto;padding:22px 24px;display:flex;flex-wrap:wrap;gap:14px 32px;align-items:center;justify-content:space-between;font-size:16px">
+<span class="pt"><img src="https://app.saadigymnastics.co.uk/img/bg-logo-white.png" alt="British Gymnastics" style="height:36px">Proud to be a British Gymnastics Club</span><span class="pt">Powered by<img src="https://app.saadigymnastics.co.uk/img/ngl-logo-white.png" alt="National Gymnastics League" style="height:40px"></span></div></div></div>
