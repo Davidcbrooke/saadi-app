@@ -7,7 +7,7 @@
   const t = (name, age, id, img, p, type) => ({ name, age, link: ORG + 'discipline/' + id, image: IMG + img + '&t=justgobookingattachment&p=' + p + '&p1=2', type });
 
   window.SAADI = {
-    updated: '11 December 2026',
+    updated: '17 December 2026',
     website: 'https://www.saadigymnastics.co.uk',
     allClasses: ORG,
 
@@ -31,7 +31,6 @@
       { name: 'Parent & Child', price: '£8', note: 'per class, paid termly, or £9 pay as you go', colour: '#E84187' },
       { name: 'Pre-School', price: '£10', note: 'per class, paid termly, or £11 pay as you go', colour: '#E84187' },
       { name: 'Recreational', price: '£15', note: 'per class, paid termly', colour: '#E88230' },
-      { name: 'Advanced Recreational', price: '£24', note: 'per 2-hour class, paid termly', colour: '#E88230' },
       { name: 'Novice', price: '£17', note: 'per 1¼-hour class, paid termly', colour: '#0071B3' },
       { name: 'Novice Plus (boys 7–11)', price: '£92', note: 'a month for a 2-hour Saturday class (trial £22)', colour: '#0071B3' },
       { name: 'Youth Gym', price: '£16', note: 'pay as you go', colour: '#01AFB8' },
